@@ -1,0 +1,5 @@
+.claude/
+backup/
+__pycache__/
+*.tmp
+.DS_Store

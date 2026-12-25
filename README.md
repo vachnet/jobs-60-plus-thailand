@@ -40,3 +40,7 @@ Job ads come from [ไทยมีงานทำ](https://xn--72c5abh2bf8icw0m9
 Photos: Unsplash, [Unsplash License](https://unsplash.com/license); photographers are credited in the page footer.
 
 Font: IBM Plex Sans Thai Looped, [SIL Open Font License](fonts/OFL.txt).
+
+## License
+
+Code: [MIT](LICENSE). It does not cover the job ads, photos or font, which keep the terms above.

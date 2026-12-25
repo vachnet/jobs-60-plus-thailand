@@ -59,7 +59,11 @@ FUNCTIONS = ((r'ขับรถ|แม่บ้าน|รปภ|รักษา�
              (r'ธุรการ|ประสานงาน', 'ธุรการ/ประสานงานทั่วไป/คีย์ข้อมูล'), (r'ช่าง', 'ช่าง/โฟร์แมน'),
              (r'ครัว|อาหาร|กาแฟ', 'อาหารและเครื่องดื่ม'), (r'ผลิต|โรงงาน', 'โรงงาน/ผลิต/ควบคุมคุณภาพ'))
 
-opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+jar = http.cookiejar.CookieJar()
+# The site shows an announcement before the first page. Its script marks it as seen with this cookie; we run no scripts.
+jar.set_cookie(http.cookiejar.Cookie(0, 'thaime_homepage_banner_visited', '1', None, False, BASE.split('//')[1], True, False,
+                                     '/', True, False, None, False, None, None, {}))
+opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
 opener.addheaders = [('User-Agent', 'SeniorJobsTH/1.0 (non-commercial job index)')]
 
 
@@ -268,7 +272,10 @@ def state_jobs(old):
 
 
 def collect(old, full=False):
-    token = re.search(r'name="_token"[^>]*value="([^"]+)"', fetch('/job'))[1]
+    token = re.search(r'name="_token"[^>]*value="([^"]+)"', fetch('/job'))
+    if not token:
+        sys.exit('STOPPED, old data kept: the job search page has changed or is hidden behind another page')
+    token = token[1]
     form = {'_token': token, 'sort': 'latest'}
     functions = {f['value']: f['name'].strip(' /') for f in json.loads(fetch('/api/job/type', form))['data']}
     ads = {}

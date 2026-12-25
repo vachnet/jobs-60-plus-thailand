@@ -1,5 +1,5 @@
 window.JOB_DATA = {
- "updated": "2026-12-25T18:05+07:00",
+ "updated": "2026-12-26T06:05+07:00",
  "jobs": [
   {
    "id": "doe-3371905",
@@ -123,37 +123,6 @@ window.JOB_DATA = {
    "source": "ไทยมีงานทำ",
    "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371840",
    "kind": "โรงงาน ช่าง คนสวน",
-   "work": []
-  },
-  {
-   "id": "doe-3371529",
-   "title": "คนทำความสะอาด",
-   "employer": "บริษัท สงวนวงษ์อุตสาหกรรม จำกัด",
-   "provinces": [
-    "นครราชสีมา"
-   ],
-   "district": "เมืองนครราชสีมา",
-   "function": "ส่งเอกสาร-ผลิตภัณฑ์/ขับรถ/แม่บ้าน/รปภ.",
-   "payMin": 359.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 9334,
-   "contract": "ประจำ",
-   "ageMin": 61,
-   "ageMax": 67,
-   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
-   "education": "ม.3, ม.ศ.3",
-   "hours": "08:00-17:00",
-   "openings": 1,
-   "forDisabled": false,
-   "description": "ทำความสะอาด",
-   "welfare": "",
-   "posted": "2026-12-24",
-   "expires": "2026-12-26",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371529",
-   "kind": "ขับรถ แม่บ้าน รปภ.",
    "work": []
   },
   {
@@ -1905,37 +1874,6 @@ window.JOB_DATA = {
    ]
   },
   {
-   "id": "doe-3356477",
-   "title": "Customer Service",
-   "employer": "บริษัท ทรู ทัช จำกัด",
-   "provinces": [
-    "กรุงเทพมหานคร"
-   ],
-   "district": "เขตห้วยขวาง",
-   "function": "บริการลูกค้า",
-   "payMin": 50.0,
-   "payMax": null,
-   "payUnit": "ชั่วโมง",
-   "payUnitCorrected": false,
-   "monthly": 10400,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 65,
-   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
-   "education": "ปวส., ปทส. ถึง ป.ตรี",
-   "hours": "08:00-17:00",
-   "openings": 3,
-   "forDisabled": false,
-   "description": "รับสายลูกค้า รับเรื่องร้องเรียน  สามารถดูเเลตัวเอง ใช้อุปกรณ์ที่ทำงานได้\n,",
-   "welfare": "เงินช่วยเหลือกรณีต่างๆ - ประกันสังคมและกองทุนเงินทดแทน - ประกันสุขภาพ - ประกันอุบัติเหตุและชีวิตกลุ่ม - วันหยุดพักผ่อนประจำปีและวันหยุดตามประเพณี - ส่วนลดพิเศษผลิตภัณฑ์ TRUE สำหรับพนักงานและครอบครัว - อื่นๆตามข้อตกลงและเงื่อนไขของบริษัท",
-   "posted": "2026-10-20",
-   "expires": "2027-01-18",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356477",
-   "kind": "บริการลูกค้า",
-   "work": []
-  },
-  {
    "id": "doe-3356478",
    "title": "พนักงานบริการ Part-Time",
    "employer": "บริษัท แฮปปี้ เนสท์ สเปซ จำกัด",
@@ -2188,6 +2126,37 @@ window.JOB_DATA = {
    "work": [
     "เข้ากะหรือทำงานกลางคืน"
    ]
+  },
+  {
+   "id": "doe-3356477",
+   "title": "Customer Service",
+   "employer": "บริษัท ทรู ทัช จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตห้วยขวาง",
+   "function": "บริการลูกค้า",
+   "payMin": 50.0,
+   "payMax": null,
+   "payUnit": "ชั่วโมง",
+   "payUnitCorrected": false,
+   "monthly": 10400,
+   "contract": "ประจำ",
+   "ageMin": 60,
+   "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ปวส., ปทส. ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 3,
+   "forDisabled": false,
+   "description": "รับสายลูกค้า รับเรื่องร้องเรียน  สามารถดูเเลตัวเอง ใช้อุปกรณ์ที่ทำงานได้\n,",
+   "welfare": "เงินช่วยเหลือกรณีต่างๆ - ประกันสังคมและกองทุนเงินทดแทน - ประกันสุขภาพ - ประกันอุบัติเหตุและชีวิตกลุ่ม - วันหยุดพักผ่อนประจำปีและวันหยุดตามประเพณี - ส่วนลดพิเศษผลิตภัณฑ์ TRUE สำหรับพนักงานและครอบครัว - อื่นๆตามข้อตกลงและเงื่อนไขของบริษัท",
+   "posted": "2026-10-20",
+   "expires": "2027-01-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356477",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3356480",

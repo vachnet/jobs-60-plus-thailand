@@ -1,6 +1,130 @@
 window.JOB_DATA = {
- "updated": "2026-12-24T12:30+07:00",
+ "updated": "2026-12-25T13:19+07:00",
  "jobs": [
+  {
+   "id": "doe-3371740",
+   "title": "พนักงานทั่วไป (ผู้พิการ)",
+   "employer": "บริษัท ไอ-เทล คอร์ปอเรชั่น จำกัด สาขาสงขลา",
+   "provinces": [
+    "สงขลา"
+   ],
+   "district": "เมืองสงขลา",
+   "function": "โรงงาน/ผลิต/ควบคุมคุณภาพ",
+   "payMin": 10000.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 10000,
+   "contract": "ประจำ",
+   "ageMin": 18,
+   "ageMax": 60,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 2,
+   "forDisabled": true,
+   "description": "",
+   "welfare": "",
+   "posted": "2026-12-25",
+   "expires": "2027-03-25",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371740",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
+  },
+  {
+   "id": "doe-3371840",
+   "title": "พนักงานทั่วไป (คนพิการ)",
+   "employer": "บริษัท เจอีดี เอ็กซ์เพรส จำกัด (สำนักงานใหญ่)",
+   "provinces": [
+    "สงขลา"
+   ],
+   "district": "หาดใหญ่",
+   "function": "โรงงาน/ผลิต/ควบคุมคุณภาพ",
+   "payMin": 380.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 9880,
+   "contract": "ประจำ",
+   "ageMin": 18,
+   "ageMax": 60,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ป.4, ป.6, ป.7 ถึง ปวส., ปทส.",
+   "hours": "08:00-17:00",
+   "openings": 1,
+   "forDisabled": true,
+   "description": "",
+   "welfare": "ประกันสังคม ยูนิฟอร์ม",
+   "posted": "2026-12-25",
+   "expires": "2027-03-25",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371840",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
+  },
+  {
+   "id": "doe-3371529",
+   "title": "คนทำความสะอาด",
+   "employer": "บริษัท สงวนวงษ์อุตสาหกรรม จำกัด",
+   "provinces": [
+    "นครราชสีมา"
+   ],
+   "district": "เมืองนครราชสีมา",
+   "function": "ส่งเอกสาร-ผลิตภัณฑ์/ขับรถ/แม่บ้าน/รปภ.",
+   "payMin": 359.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 9334,
+   "contract": "ประจำ",
+   "ageMin": 61,
+   "ageMax": 67,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ม.3, ม.ศ.3",
+   "hours": "08:00-17:00",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "ทำความสะอาด",
+   "welfare": "",
+   "posted": "2026-12-24",
+   "expires": "2026-12-26",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371529",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
+  },
+  {
+   "id": "doe-3371625",
+   "title": "ผู้ดูแลผู้สูงอายุ",
+   "employer": "ห้างหุ้นส่วนจำกัด พูลชัยทวีกิจ",
+   "provinces": [
+    "พะเยา"
+   ],
+   "district": "เมืองพะเยา",
+   "function": "แพทย์/พยาบาล/เภสัช/บริการทางสุขภาพ",
+   "payMin": 10000.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 10000,
+   "contract": "ประจำ",
+   "ageMin": 60,
+   "ageMax": 68,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ม.6, ม.ศ.5 ถึง ปวส., ปทส.",
+   "hours": "08:00-17:30",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "ดูแลผู้สูงอายุ ไม่ได้ป่วยติดเตียง",
+   "welfare": "",
+   "posted": "2026-12-24",
+   "expires": "2027-01-15",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371625",
+   "kind": "อื่น ๆ",
+   "work": []
+  },
   {
    "id": "doe-3370894",
    "title": "แม่บ้าน",
@@ -18,6 +142,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ม.6, ม.ศ.5",
    "hours": "08:00-17:00",
    "openings": 1,
@@ -27,7 +152,11 @@ window.JOB_DATA = {
    "posted": "2026-12-23",
    "expires": "2027-03-23",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370894"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370894",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": [
+    "มีล่วงเวลา"
+   ]
   },
   {
    "id": "doe-3370897",
@@ -46,6 +175,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ม.6, ม.ศ.5",
    "hours": "08:00-17:00",
    "openings": 2,
@@ -55,7 +185,9 @@ window.JOB_DATA = {
    "posted": "2026-12-23",
    "expires": "2027-03-23",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370897"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370897",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3370932",
@@ -74,6 +206,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.โท",
    "hours": "08:00-17:00",
    "openings": 5,
@@ -83,35 +216,9 @@ window.JOB_DATA = {
    "posted": "2026-12-23",
    "expires": "2027-03-23",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370932"
-  },
-  {
-   "id": "doe-3370934",
-   "title": "พนักงานทั่วไป (ผู้สูงอายุ",
-   "employer": "บริษัท บีโปรดักส์อินดัสตรี้ จำกัด (ลำพูน)",
-   "provinces": [
-    "ลำพูน"
-   ],
-   "district": "เมืองลำพูน",
-   "function": "โรงงาน/ผลิต/ควบคุมคุณภาพ",
-   "payMin": 350.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 9100,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 75,
-   "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
-   "hours": "08:30-17:30",
-   "openings": 1,
-   "forDisabled": false,
-   "description": "พนักงานทั่วไป (สำหรับผู้สูงอายุ)",
-   "welfare": "",
-   "posted": "2026-12-23",
-   "expires": "2027-03-23",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370934"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370932",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3370821",
@@ -130,6 +237,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "08:30-17:30",
    "openings": 3,
@@ -139,35 +247,9 @@ window.JOB_DATA = {
    "posted": "2026-12-22",
    "expires": "2027-03-22",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370821"
-  },
-  {
-   "id": "doe-3370664",
-   "title": "เจ้าหน้าที่ตรวจเช็คสินค้า",
-   "employer": "บริษัท แม่ไก่ อินเตอร์ฟูดส์ 2019 จำกัด",
-   "provinces": [
-    "นครปฐม"
-   ],
-   "district": "บางเลน",
-   "function": "จัดซื้อ/Logistics/คลังสินค้า/Import & Export",
-   "payMin": 372.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 9672,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 75,
-   "education": "ป.4, ป.6, ป.7",
-   "hours": "09:00-18:00",
-   "openings": 2,
-   "forDisabled": false,
-   "description": "ตรวจเช็คสินค้า ทำคอนเทนต์ ทำงานยืดหยุ่นได้",
-   "welfare": "",
-   "posted": "2026-12-22",
-   "expires": "2026-12-31",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370664"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370821",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
   },
   {
    "id": "doe-3369332",
@@ -186,6 +268,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 2,
@@ -195,7 +278,9 @@ window.JOB_DATA = {
    "posted": "2026-12-17",
    "expires": "2027-03-17",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369332"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369332",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3369336",
@@ -214,6 +299,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 69,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ม.6, ม.ศ.5",
    "hours": "08:30-17:30",
    "openings": 1,
@@ -223,7 +309,9 @@ window.JOB_DATA = {
    "posted": "2026-12-17",
    "expires": "2027-03-17",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369336"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369336",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3369154",
@@ -242,6 +330,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 4,
@@ -251,7 +340,9 @@ window.JOB_DATA = {
    "posted": "2026-12-16",
    "expires": "2027-03-16",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369154"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369154",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3368970",
@@ -270,6 +361,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม",
    "hours": "08:00-17:00",
    "openings": 1,
@@ -279,7 +371,40 @@ window.JOB_DATA = {
    "posted": "2026-12-15",
    "expires": "2027-03-15",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3368970"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3368970",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
+  },
+  {
+   "id": "state-438117",
+   "title": "พนักงานผู้สูงอายุชำนาญงานเฉพาะทางด้านวิศวกรรมโยธา",
+   "employer": "องค์การบริหารส่วนจังหวัดเชียงใหม่",
+   "provinces": [
+    "เชียงใหม่"
+   ],
+   "district": "",
+   "function": "งานหน่วยงานรัฐ",
+   "payMin": 30000.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 30000,
+   "contract": "ชั่วคราว",
+   "ageMin": 60,
+   "ageMax": null,
+   "ageNote": "",
+   "education": "ตามประกาศ",
+   "hours": "",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "งานของหน่วยงานรัฐที่เปิดรับเฉพาะผู้สูงอายุ บางตำแหน่งต้องเคยรับราชการ อ่านคุณสมบัติและเอกสารในประกาศก่อนสมัคร",
+   "welfare": "",
+   "posted": "2026-12-12",
+   "expires": "2026-12-30",
+   "source": "ThaiJobsGov",
+   "url": "https://www.thaijobsgov.com/438117/",
+   "kind": "อื่น ๆ",
+   "work": []
   },
   {
    "id": "doe-3367968",
@@ -298,6 +423,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 1,
@@ -307,7 +433,9 @@ window.JOB_DATA = {
    "posted": "2026-12-09",
    "expires": "2027-01-25",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3367968"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3367968",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3367978",
@@ -326,6 +454,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 1,
@@ -335,10 +464,12 @@ window.JOB_DATA = {
    "posted": "2026-12-09",
    "expires": "2027-01-25",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3367978"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3367978",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
-   "id": "partner-https://www.jobbkk.com/jobs/detail/22123/1389473",
+   "id": "partner-6d754df57a",
    "title": "ขับรถ รับ-ส่งรถ สาขาสนามบินภูเก็ต (โครงการเกษียณสำราญ มีงานทำ)",
    "employer": "บริษัท ไทยเร้นท์อะคาร์ คอร์ปอเรชั่น จำกัด",
    "provinces": [
@@ -354,6 +485,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": null,
    "ageMax": null,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่า ม.6 ถึง ปวส.",
    "hours": "",
    "openings": 1,
@@ -363,7 +495,43 @@ window.JOB_DATA = {
    "posted": "2026-12-04",
    "expires": null,
    "source": "JobBKK",
-   "url": "https://www.jobbkk.com/jobs/detail/22123/1389473"
+   "url": "https://www.jobbkk.com/jobs/detail/22123/1389473",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
+  },
+  {
+   "id": "doe-3366551",
+   "title": "ช่างเทคนิค ช่างประจำอาคาร",
+   "employer": "บริษัท รักษาความปลอดภัย กรุงไทยธุรกิจบริการ จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตวังทองหลาง",
+   "function": "ช่างเทคนิค",
+   "payMin": 18200.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 18200,
+   "contract": "ประจำ",
+   "ageMin": 21,
+   "ageMax": 60,
+   "ageNote": "รับอายุไม่เกิน 60 ปี",
+   "education": "ปวช., ปวท. ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 20,
+   "forDisabled": false,
+   "description": "รับสมัครด่วน!! ช่างเทคนิค (โซน กทม.) ประจำ ธนาคารกรุงไทย\nบริษัท รักษาความปลอดภัย กรุงไทยธุรกิจบริการ จำกัด\nประจำ อาคารนานาเหนือ จำนวน 4 อัตรา\n- อาคารสุขุมวิท           จำนวน 2 อัตรา\n- อาคารถนนศรีอยุธยา    จำนวน 2 อัตรา\n- อาคารสวนมะลิ           จำนวน 3 อัตรา\n- อาคารปทุมวัน             จำนวน 1 อัตรา\n- อาคารสะพานขาว          จำนวน  1 อัตรา\n- อาคารปรีชาคอมเพล็กซ์    จำนวน 1 อัตรา\nรายได้ 18,200 บ. (ยังไม่รวม OT )\nรายละเอียดงาน\nตรวจสอบและแก้ไขงานระบบไฟฟ้า,ประปา,เครื่องปรับอากาศ เบื้องต้น\nซ่อมบำรุงและซ่อมแซมแก้ไข ระบบสาธารณูปโภค ต่างๆที่ได้รับแจ้ง\nงานอื่นๆ ที่ได้รับมอบหมาย\nระบบไฟฟ้า / ระบบประปา / งานซ่อมบำรุง อาคารทั่วไป\nคุณสมบัติผู้สมัคร\nเพศ  หญิง / ชาย (ผ่านการเกณฑ์ทางทหารแล้ว)\nอายุ  21  - 60 ปี\nวุฒิการศึกษา ปวช. - ปวส. ขึ้นไป ช่างอุตสาหกรรมหรือสาขาอื่นๆที่เกี่ยวข้อง\nมีประสบการณ์ช่างซ่อมบำรุงอาคารหรือช่างโรงงาน เดือนขึ้นไป\nผ่านการทดสอบมาตรฐานฝีมือแรงงานแห่งชาติสาขาช่างไฟฟ้าภายในอาคารระดับ 1\nสามารถทำงาน ล่วงเวลาและเป็นกะได้ หรือขึ้นอยู่กับจัดตารางการทำงานจากหัวหน้างาน\nสามารถแก้ไข งานระบบเบื้องต้นได้ เช่น เช็คระบบไฟฟ้า, เปลี่ยนหลอดไฟ ระบบสุขาภิบาล\nมีจิตใจรักงานบริการ\nสนใจสมัครติดต่อ: สนใจติดต่อ : ส้มสรรหา  หรือ  #งานกทม. #งานพร้อมพงษ์ #รับสมัครงานด่วน #ช่างอาคาร",
+   "welfare": "โบนัส ประกันสังคม ประกันอุบัติเหตุ",
+   "posted": "2026-12-02",
+   "expires": "2027-03-02",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3366551",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน",
+    "มีล่วงเวลา"
+   ]
   },
   {
    "id": "doe-3366131",
@@ -382,6 +550,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "",
    "openings": 30,
@@ -391,7 +560,40 @@ window.JOB_DATA = {
    "posted": "2026-11-30",
    "expires": "2026-12-28",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3366131"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3366131",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
+  },
+  {
+   "id": "doe-3365888",
+   "title": "แม่บ้าน",
+   "employer": "บ้านส่วนบุคคล",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตตลิ่งชัน",
+   "function": "ส่งเอกสาร-ผลิตภัณฑ์/ขับรถ/แม่บ้าน/รปภ.",
+   "payMin": 12000.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 12000,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
+   "hours": "07:00-16:30",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "เปิดบ้าน\n-กวาดบ้าน ถูบ้าน\n-ซักผ้า รีด ผ้า\n-และอื่น ๆ ที่ได้รับมอบหมาย ตามตกลง\nยินดีรับผู้สูงอายุเกิน 60 ที่สามารถทำงานได้ โดยพิจารณาจากตัวนายจ้าง",
+   "welfare": "ที่พัก , อาหารฟรี",
+   "posted": "2026-11-27",
+   "expires": "2027-02-25",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365888",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
   },
   {
    "id": "doe-3365706",
@@ -410,6 +612,7 @@ window.JOB_DATA = {
    "contract": "พาร์ทไทม์",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 20,
@@ -419,7 +622,11 @@ window.JOB_DATA = {
    "posted": "2026-11-26",
    "expires": "2027-02-24",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365706"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365706",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
   },
   {
    "id": "doe-3365467",
@@ -449,6 +656,7 @@ window.JOB_DATA = {
    "contract": "พาร์ทไทม์",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "09:00-17:00",
    "openings": 37,
@@ -458,7 +666,9 @@ window.JOB_DATA = {
    "posted": "2026-11-25",
    "expires": "2026-12-31",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365467"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365467",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": []
   },
   {
    "id": "doe-3365088",
@@ -477,6 +687,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ม.3, ม.ศ.3",
    "hours": "08:00-17:00",
    "openings": 1,
@@ -486,7 +697,9 @@ window.JOB_DATA = {
    "posted": "2026-11-24",
    "expires": "2027-02-22",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365088"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365088",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3364668",
@@ -505,6 +718,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม ถึง ป.4, ป.6, ป.7",
    "hours": "07:00-17:00",
    "openings": 1,
@@ -514,7 +728,9 @@ window.JOB_DATA = {
    "posted": "2026-11-23",
    "expires": "2027-02-21",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364668"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364668",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3364919",
@@ -533,6 +749,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ปวช., ปวท.",
    "hours": "08:00-17:00",
    "openings": 4,
@@ -542,7 +759,42 @@ window.JOB_DATA = {
    "posted": "2026-11-23",
    "expires": "2027-02-21",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364919"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364919",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
+  },
+  {
+   "id": "doe-3364372",
+   "title": "พนักงานขาย",
+   "employer": "ธนาคารกรุงศรีอยุธยา จำกัด มหาชน",
+   "provinces": [
+    "กรุงเทพมหานคร",
+    "ขอนแก่น",
+    "เชียงใหม่"
+   ],
+   "district": "เขตยานนาวา",
+   "function": "การขาย/การตลาด",
+   "payMin": 18000.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 18000,
+   "contract": "ชั่วคราว",
+   "ageMin": 18,
+   "ageMax": 70,
+   "ageNote": "รับอายุไม่เกิน 70 ปี",
+   "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
+   "hours": "08:30-17:30",
+   "openings": 100,
+   "forDisabled": false,
+   "description": "นำเสนอขายผลิตภัณฑ์สินเชื่อหมุนเวียนส่วนบุคคลทางโทรศัพท์ และผลิตภัณฑ์บริการทางการเงินต่างๆ เช่น บัตรเครดิต ให้กับลูกค้าได้อย่างเหมาะสม\nคุณสมบัติของผู้สมัคร\n- ระดับการศึกษา ปริญญาตรี, อนุปริญญา, ปวส., ปวช., มัธยมศึกษาตอนปลาย\n- ไม่ต้องมีประสบการณ์ ยินดีรับนักศึกษาจบใหม่\n- ชาย – หญิง อายุตั้งแต่ 18 - 70 ปี\n- วุฒิการศึกษาระดับ ม.6/ปวช. ขึ้นไป\n- รายได้แบบคอมมิสชั่นรายเดือน\n- มีมนุษย์สัมพันธ์ดี มีความกระตือรือล้น มีทักษะในการเจรจาต่อรอง\n- มีความรู้ หรือทักษะในธุรกิจ สินเชื่อส่วนบุคคล และบัตรเครดิต\n- หากมีประสบการณ์งานขาย หรืองานที่เกี่ยวข้อง จะได้รับการพิจารณาเป็นพิเศษ\nสวัสดิการ\n- เงินพิเศษสะสม ราย 2 เดือน , ราย 6 เดือน และรายปี * (ขึ้นอยู่กับกลุ่มงาน)\n- ประกันสุขภาพผู้ป่วยใน, ผู้ป่วยนอก *\n- ท่องเที่ยวต่างประเทศ *\n* ขึ้นอยู่กับผลอนุมัติและยอดขายตามเงื่อนไขที่กำหนด\nสถานที่ทำงาน\nสำนักงานใหญ่พระราม 3 ชั้น 9 อาคาร B (KSRM), กรุงเทพและปริมณฑล (สาขาต่างจังหวัด ขอนแก่น เชียงใหม่ หาดใหญ่ โคราช)\nสนใจ ต่อ 71123\nต่อ 71312",
+   "welfare": "",
+   "posted": "2026-11-20",
+   "expires": "2027-02-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364372",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3364040",
@@ -561,6 +813,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 18,
    "ageMax": 64,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ม.6, ม.ศ.5",
    "hours": "08:00-18:00",
    "openings": 1,
@@ -570,7 +823,9 @@ window.JOB_DATA = {
    "posted": "2026-11-19",
    "expires": "2027-02-17",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364040"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364040",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3363217",
@@ -589,6 +844,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "09:00-18:00",
    "openings": 1,
@@ -598,7 +854,9 @@ window.JOB_DATA = {
    "posted": "2026-11-17",
    "expires": "2027-02-15",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3363217"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3363217",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3363294",
@@ -617,6 +875,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 80,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.ตรี",
    "hours": "08:30-12:00",
    "openings": 1,
@@ -626,7 +885,9 @@ window.JOB_DATA = {
    "posted": "2026-11-17",
    "expires": "2027-02-15",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3363294"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3363294",
+   "kind": "งานสำนักงาน",
+   "work": []
   },
   {
    "id": "doe-3362254",
@@ -645,6 +906,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.6, ม.ศ.5 ถึง ป.โท",
    "hours": "08:00-17:00",
    "openings": 1,
@@ -654,7 +916,9 @@ window.JOB_DATA = {
    "posted": "2026-11-13",
    "expires": "2027-02-11",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362254"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362254",
+   "kind": "งานสำนักงาน",
+   "work": []
   },
   {
    "id": "doe-3362078",
@@ -673,6 +937,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "09:00-18:00",
    "openings": 25,
@@ -682,7 +947,9 @@ window.JOB_DATA = {
    "posted": "2026-11-12",
    "expires": "2027-02-10",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362078"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362078",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3362079",
@@ -701,6 +968,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "09:00-18:00",
    "openings": 25,
@@ -710,7 +978,9 @@ window.JOB_DATA = {
    "posted": "2026-11-12",
    "expires": "2027-02-10",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362079"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362079",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": []
   },
   {
    "id": "doe-3362082",
@@ -729,6 +999,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "09:00-18:00",
    "openings": 25,
@@ -738,7 +1009,9 @@ window.JOB_DATA = {
    "posted": "2026-11-12",
    "expires": "2027-02-10",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362082"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362082",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
   },
   {
    "id": "doe-3362084",
@@ -757,6 +1030,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "09:00-18:00",
    "openings": 25,
@@ -766,7 +1040,9 @@ window.JOB_DATA = {
    "posted": "2026-11-12",
    "expires": "2027-02-10",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362084"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362084",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3361516",
@@ -785,6 +1061,7 @@ window.JOB_DATA = {
    "contract": "พาร์ทไทม์",
    "ageMin": 60,
    "ageMax": 78,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม ถึง ป.ตรี",
    "hours": "08:00-15:00",
    "openings": 1,
@@ -794,7 +1071,9 @@ window.JOB_DATA = {
    "posted": "2026-11-11",
    "expires": "2027-02-09",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361516"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361516",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": []
   },
   {
    "id": "doe-3361673",
@@ -813,6 +1092,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 80,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ปวช., ปวท. ถึง ป.ตรี",
    "hours": "08:30-17:00",
    "openings": 1,
@@ -822,7 +1102,9 @@ window.JOB_DATA = {
    "posted": "2026-11-11",
    "expires": "2027-02-09",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361673"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361673",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3361433",
@@ -841,6 +1123,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 80,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม ถึง ป.ตรี",
    "hours": "08:30-17:30",
    "openings": 2,
@@ -850,7 +1133,9 @@ window.JOB_DATA = {
    "posted": "2026-11-10",
    "expires": "2027-02-08",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361433"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361433",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3359755",
@@ -872,6 +1157,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 68,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 5,
@@ -881,7 +1167,42 @@ window.JOB_DATA = {
    "posted": "2026-11-05",
    "expires": "2027-02-03",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3359755"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3359755",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
+  },
+  {
+   "id": "doe-3360129",
+   "title": "พนักงานดูแลความปลอดภัย, พนักงานรักษาความปลอดภัย(ยาม)",
+   "employer": "ไทยไพศาลสลักภัณฑ์ จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตบางคอแหลม",
+   "function": "ส่งเอกสาร-ผลิตภัณฑ์/ขับรถ/แม่บ้าน/รปภ.",
+   "payMin": 600.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 15600,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ป.4, ป.6, ป.7 ถึง ปวส., ปทส.",
+   "hours": "07:00-19:00",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "ยินดีรับผู้สูงอายุ",
+   "welfare": "",
+   "posted": "2026-11-05",
+   "expires": "2027-02-03",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3360129",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
   },
   {
    "id": "doe-3359175",
@@ -902,6 +1223,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "09:00-18:00",
    "openings": 2,
@@ -911,7 +1233,9 @@ window.JOB_DATA = {
    "posted": "2026-11-03",
    "expires": "2027-02-01",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3359175"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3359175",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3358670",
@@ -930,6 +1254,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "",
    "openings": 5,
@@ -939,7 +1264,11 @@ window.JOB_DATA = {
    "posted": "2026-11-02",
    "expires": "2027-01-31",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358670"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358670",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
   },
   {
    "id": "doe-3358475",
@@ -958,6 +1287,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ปวส., ปทส.",
    "hours": "08:00-17:00",
    "openings": 3,
@@ -967,7 +1297,9 @@ window.JOB_DATA = {
    "posted": "2026-10-30",
    "expires": "2027-01-28",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358475"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358475",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3358476",
@@ -986,6 +1318,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ปวส., ปทส.",
    "hours": "08:00-17:00",
    "openings": 3,
@@ -995,7 +1328,11 @@ window.JOB_DATA = {
    "posted": "2026-10-30",
    "expires": "2027-01-28",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358476"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358476",
+   "kind": "คลังสินค้า",
+   "work": [
+    "ยกของ"
+   ]
   },
   {
    "id": "doe-3358499",
@@ -1014,6 +1351,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ม.3, ม.ศ.3",
    "hours": "08:00-17:00",
    "openings": 1,
@@ -1023,7 +1361,102 @@ window.JOB_DATA = {
    "posted": "2026-10-30",
    "expires": "2027-01-28",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358499"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358499",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
+  },
+  {
+   "id": "doe-3358373",
+   "title": "Assistant Data Analyst",
+   "employer": "บริษัท ดาต้าโปร บิวสิเนส จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตวัฒนา",
+   "function": "เศรษฐศาสตร์/หุ้น/สถิติ/ประกันภัย",
+   "payMin": 17474.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 17474,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "ประกาศระบุว่าไม่จำกัดอายุ",
+   "education": "ป.ตรี",
+   "hours": "08:30-17:30",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "ตำแหน่ง Data Analysis\n- ป.ตรี เน้น วิศวกรรมคอมพิวเตอร์ Sci-Data\n- ไม่จำกัด อายุ\n- มีพื้นฐาน Power BI /Power Query/Python หรือ R เพื่อใช้ดึงข้อนำมูลเสนอผู้บริหาร (มีทักษะในการนำเสนอข้อมูลและอธิบายเป็นภาษาที่เข้าใจง่าย)\nกรณีเข้าปฏิบัติงานที่หน่วยงาน ทำงาน วันจันทร์ - วันศุกร์ หรือเสาร์ อาทิตย์ และนักขัตฤกษ์ 08.30 - 17.30 น.\nกรณีไปปฏิบัติงานด้านนอก ตามเวลาที่หน่วยงานกำหนด",
+   "welfare": "",
+   "posted": "2026-10-29",
+   "expires": "2027-01-27",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358373",
+   "kind": "อื่น ๆ",
+   "work": []
+  },
+  {
+   "id": "partner-5c278d5981",
+   "title": "รับสมัครเซลล์อสังหาริมทรัพย์",
+   "employer": "บริษัท ซ่างเหอ จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตวัฒนา",
+   "function": "งานอื่นๆ",
+   "payMin": null,
+   "payMax": null,
+   "payUnit": null,
+   "payUnitCorrected": false,
+   "monthly": null,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "ประกาศระบุว่าไม่จำกัดอายุ",
+   "education": "ปริญญาตรี",
+   "hours": "",
+   "openings": 2,
+   "forDisabled": false,
+   "description": "วุฒิ ป.ตรี ขึ้นไป (ไม่จำกัดเพศและอายุ) สามารถฟัง พูด อ่าน เขียน ภาษาจีนและอังกฤษได้ดี มีความอดทน กระตือรือร้น และรับผิดชอบต่องานที่ได้รับมอบหมาย สามารถแก้ไขปัญหาเฉพาะหน้าได้ดี หากมีประสบการณ์งานอสังหาริมทรัพย์จะพิจารณาเป็นพิเศษ! ปล่อยเช่า/ขายห้องชุดคอนโดมิเนียม ดูแลและบริการลูกค้าระหว่างสัญญาเช่า โพสต์โปรโมทห้องชุดของบริษัทผ่านช่องทางออนไลน์ ค้นหาลูกค้าใหม่และปิดการขาย",
+   "welfare": "",
+   "posted": "2026-10-27",
+   "expires": null,
+   "source": "JobBKK",
+   "url": "https://www.jobbkk.com/jobs/detailurgent/245754/1384717",
+   "kind": "อื่น ๆ",
+   "work": []
+  },
+  {
+   "id": "doe-3357725",
+   "title": "หัวหน้าแผนก QA/QC",
+   "employer": "บริษัท สหฟาร์ม จำกัด ลพบุรี",
+   "provinces": [
+    "ลพบุรี"
+   ],
+   "district": "ชัยบาดาล",
+   "function": "วิศวกร",
+   "payMin": 15000.0,
+   "payMax": null,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 15000,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "ประกาศระบุว่าไม่จำกัดอายุ",
+   "education": "ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 2,
+   "forDisabled": false,
+   "description": "อัตราค่าจ้างตามตกลง สาขาวิทยาศาสตร์การอาหาร รับ 5 อัตรา ไม่จำกัดอายุ",
+   "welfare": "",
+   "posted": "2026-10-26",
+   "expires": "2027-01-24",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3357725",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3357118",
@@ -1042,6 +1475,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 12,
@@ -1051,7 +1485,9 @@ window.JOB_DATA = {
    "posted": "2026-10-22",
    "expires": "2027-01-20",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3357118"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3357118",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3356513",
@@ -1070,6 +1506,7 @@ window.JOB_DATA = {
    "contract": "พาร์ทไทม์",
    "ageMin": 60,
    "ageMax": 80,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 15,
@@ -1079,7 +1516,11 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356513"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356513",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
   },
   {
    "id": "doe-3356520",
@@ -1098,6 +1539,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 10,
@@ -1107,7 +1549,9 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356520"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356520",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3356530",
@@ -1126,6 +1570,7 @@ window.JOB_DATA = {
    "contract": "พาร์ทไทม์",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 15,
@@ -1135,7 +1580,11 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356530"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356530",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
   },
   {
    "id": "doe-3356587",
@@ -1154,6 +1603,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม",
    "hours": "08:00-17:00",
    "openings": 30,
@@ -1163,7 +1613,11 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356587"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356587",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
   },
   {
    "id": "doe-3356601",
@@ -1182,6 +1636,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3",
    "hours": "08:00-17:00",
    "openings": 100,
@@ -1191,7 +1646,9 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356601"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356601",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3356626",
@@ -1212,6 +1669,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 50,
@@ -1221,7 +1679,9 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356626"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356626",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3356629",
@@ -1240,6 +1700,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 200,
@@ -1249,7 +1710,9 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356629"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356629",
+   "kind": "คลังสินค้า",
+   "work": []
   },
   {
    "id": "doe-3356634",
@@ -1268,6 +1731,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 100,
@@ -1277,7 +1741,9 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356634"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356634",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
   },
   {
    "id": "doe-3356664",
@@ -1296,6 +1762,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.6, ม.ศ.5 ถึง ป.ตรี",
    "hours": "09:00-20:00",
    "openings": 10,
@@ -1305,7 +1772,9 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356664"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356664",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3356727",
@@ -1324,6 +1793,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-16:00",
    "openings": 20,
@@ -1333,7 +1803,11 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356727"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356727",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "มีล่วงเวลา"
+   ]
   },
   {
    "id": "doe-3356729",
@@ -1352,6 +1826,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 20,
@@ -1361,147 +1836,11 @@ window.JOB_DATA = {
    "posted": "2026-10-21",
    "expires": "2027-01-19",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356729"
-  },
-  {
-   "id": "doe-3356242",
-   "title": "คนสวน",
-   "employer": "องค์การบริหารส่วนตำบลปากน้ำ",
-   "provinces": [
-    "สุโขทัย"
-   ],
-   "district": "สวรรคโลก",
-   "function": "เกษตร/สัตวบาล/ประมง/ธรณีวิทยา",
-   "payMin": 9000.0,
-   "payMax": null,
-   "payUnit": "เดือน",
-   "payUnitCorrected": false,
-   "monthly": 9000,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 66,
-   "education": "ต่ำกว่าประถม ถึง ม.3, ม.ศ.3",
-   "hours": "07:00-16:00",
-   "openings": 1,
-   "forDisabled": false,
-   "description": "ดูแลสวน และตัดแต่งต้นไม้ ทำความสะอาด",
-   "welfare": "",
-   "posted": "2026-10-20",
-   "expires": "2027-01-18",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356242"
-  },
-  {
-   "id": "doe-3356437",
-   "title": "พนักงานจัดเรียง",
-   "employer": "บริษัท อินเด็กช์ ลิฟวิ่งมอลล์ จำกัด (สนญ.)",
-   "provinces": [
-    "กรุงเทพมหานคร"
-   ],
-   "district": "เขตบางขุนเทียน",
-   "function": "การขาย/การตลาด",
-   "payMin": 400.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 10400,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 80,
-   "education": "ม.6, ม.ศ.5 ถึง ป.ตรี",
-   "hours": "08:00-17:00",
-   "openings": 19,
-   "forDisabled": false,
-   "description": "บุคลิกภาพดี มีใจรักบริการ มีมนุษยสัมพันธ์ดี\n-สามารถทำงานในช่วงเวลา Peak time ตามเวลาที่กำหนดได้\n-ไม่จำเป็นต้องมีประสบการณ์",
-   "welfare": "",
-   "posted": "2026-10-20",
-   "expires": "2027-01-18",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356437"
-  },
-  {
-   "id": "doe-3356468",
-   "title": "พนักงานบริการ",
-   "employer": "บริษัท แฮปปี้ เนสท์ สเปซ จำกัด",
-   "provinces": [
-    "กรุงเทพมหานคร"
-   ],
-   "district": "เขตบางนา",
-   "function": "อาหารและเครื่องดื่ม",
-   "payMin": 378.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 9828,
-   "contract": "ชั่วคราว",
-   "ageMin": 60,
-   "ageMax": 65,
-   "education": "ต่ำกว่าประถม",
-   "hours": "09:00-17:00",
-   "openings": 1,
-   "forDisabled": false,
-   "description": "พนักงงานบริการทั่วไปรายวัน",
-   "welfare": "",
-   "posted": "2026-10-20",
-   "expires": "2027-01-18",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356468"
-  },
-  {
-   "id": "doe-3356469",
-   "title": "พนักงานขาย",
-   "employer": "บริษัท สห ลอว์สัน จำกัด",
-   "provinces": [
-    "กรุงเทพมหานคร"
-   ],
-   "district": "เขตห้วยขวาง",
-   "function": "การขาย/การตลาด",
-   "payMin": 400.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 10400,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 65,
-   "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
-   "hours": "08:00-17:00",
-   "openings": 65,
-   "forDisabled": false,
-   "description": "ค่าจ้าง สวัสดิการ ตามมาตราฐานบริษัท\nสามารภทำงานได้ตามสาขาของบริษัท\nภายใต้แบรน Lawson 108 และ 108 Shop",
-   "welfare": "",
-   "posted": "2026-10-20",
-   "expires": "2027-01-18",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356469"
-  },
-  {
-   "id": "doe-3356470",
-   "title": "พนักงานบริการ",
-   "employer": "บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่)",
-   "provinces": [
-    "กรุงเทพมหานคร"
-   ],
-   "district": "เขตคลองเตย",
-   "function": "การขาย/การตลาด",
-   "payMin": 45.0,
-   "payMax": null,
-   "payUnit": "ชั่วโมง",
-   "payUnitCorrected": false,
-   "monthly": 9360,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 65,
-   "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
-   "hours": "08:00-17:00",
-   "openings": 10,
-   "forDisabled": false,
-   "description": "1.สามารถทำงานเป็นกะได้\n2.สามารถทำงาน 6 วันต่อสัปดาห์ได้",
-   "welfare": "",
-   "posted": "2026-10-20",
-   "expires": "2027-01-18",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356470"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356729",
+   "kind": "บริการลูกค้า",
+   "work": [
+    "มีล่วงเวลา"
+   ]
   },
   {
    "id": "doe-3356477",
@@ -1520,6 +1859,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ปวส., ปทส. ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 3,
@@ -1529,7 +1869,9 @@ window.JOB_DATA = {
    "posted": "2026-10-20",
    "expires": "2027-01-18",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356477"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356477",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3356478",
@@ -1548,6 +1890,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม",
    "hours": "09:00-17:00",
    "openings": 1,
@@ -1557,7 +1900,9 @@ window.JOB_DATA = {
    "posted": "2026-10-20",
    "expires": "2027-01-18",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356478"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356478",
+   "kind": "บริการลูกค้า",
+   "work": []
   },
   {
    "id": "doe-3356481",
@@ -1576,6 +1921,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 10,
@@ -1585,7 +1931,11 @@ window.JOB_DATA = {
    "posted": "2026-10-20",
    "expires": "2027-01-18",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356481"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356481",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
   },
   {
    "id": "doe-3356482",
@@ -1604,6 +1954,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 10,
@@ -1613,7 +1964,9 @@ window.JOB_DATA = {
    "posted": "2026-10-20",
    "expires": "2027-01-18",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356482"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356482",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": []
   },
   {
    "id": "doe-3356483",
@@ -1632,6 +1985,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 10,
@@ -1641,7 +1995,168 @@ window.JOB_DATA = {
    "posted": "2026-10-20",
    "expires": "2027-01-18",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356483"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356483",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
+  },
+  {
+   "id": "doe-3356437",
+   "title": "พนักงานจัดเรียง",
+   "employer": "บริษัท อินเด็กช์ ลิฟวิ่งมอลล์ จำกัด (สนญ.)",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตบางขุนเทียน",
+   "function": "การขาย/การตลาด",
+   "payMin": 400.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 10400,
+   "contract": "ประจำ",
+   "ageMin": 60,
+   "ageMax": 80,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ม.6, ม.ศ.5 ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 19,
+   "forDisabled": false,
+   "description": "บุคลิกภาพดี มีใจรักบริการ มีมนุษยสัมพันธ์ดี\n-สามารถทำงานในช่วงเวลา Peak time ตามเวลาที่กำหนดได้\n-ไม่จำเป็นต้องมีประสบการณ์",
+   "welfare": "",
+   "posted": "2026-10-20",
+   "expires": "2027-01-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356437",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
+  },
+  {
+   "id": "doe-3356468",
+   "title": "พนักงานบริการ",
+   "employer": "บริษัท แฮปปี้ เนสท์ สเปซ จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตบางนา",
+   "function": "อาหารและเครื่องดื่ม",
+   "payMin": 378.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 9828,
+   "contract": "ชั่วคราว",
+   "ageMin": 60,
+   "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ต่ำกว่าประถม",
+   "hours": "09:00-17:00",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "พนักงงานบริการทั่วไปรายวัน",
+   "welfare": "",
+   "posted": "2026-10-20",
+   "expires": "2027-01-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356468",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": []
+  },
+  {
+   "id": "doe-3356469",
+   "title": "พนักงานขาย",
+   "employer": "บริษัท สห ลอว์สัน จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตห้วยขวาง",
+   "function": "การขาย/การตลาด",
+   "payMin": 400.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 10400,
+   "contract": "ประจำ",
+   "ageMin": 60,
+   "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 65,
+   "forDisabled": false,
+   "description": "ค่าจ้าง สวัสดิการ ตามมาตราฐานบริษัท\nสามารภทำงานได้ตามสาขาของบริษัท\nภายใต้แบรน Lawson 108 และ 108 Shop",
+   "welfare": "",
+   "posted": "2026-10-20",
+   "expires": "2027-01-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356469",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
+  },
+  {
+   "id": "doe-3356470",
+   "title": "พนักงานบริการ",
+   "employer": "บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่)",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตคลองเตย",
+   "function": "การขาย/การตลาด",
+   "payMin": 45.0,
+   "payMax": null,
+   "payUnit": "ชั่วโมง",
+   "payUnitCorrected": false,
+   "monthly": 9360,
+   "contract": "ประจำ",
+   "ageMin": 60,
+   "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 10,
+   "forDisabled": false,
+   "description": "1.สามารถทำงานเป็นกะได้\n2.สามารถทำงาน 6 วันต่อสัปดาห์ได้",
+   "welfare": "",
+   "posted": "2026-10-20",
+   "expires": "2027-01-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356470",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
+  },
+  {
+   "id": "doe-3356480",
+   "title": "บาริสต้า",
+   "employer": "บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน)",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตห้วยขวาง",
+   "function": "อาหารและเครื่องดื่ม",
+   "payMin": 400.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": true,
+   "monthly": 10400,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "ประกาศระบุว่าไม่จำกัดอายุ",
+   "education": "ต่ำกว่าประถม ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 10,
+   "forDisabled": true,
+   "description": "ไม่จำกัดอายุ  ,ไม่จำกัดวุฒิการศึกษา , ทำงาน 6 วัน/สัปดาห์",
+   "welfare": "โบนัสประจำปี 2. กองทุนสำรองเลี้ยงชีพ 3. ค่าตำแหน่ง (บางตำแหน่งงาน) 4. ค่าคอมมิชชั่น (บางตำแหน่งงาน) 5. ค่าวิชาชีพ (บางตำแหน่ง) 6. บ้านพักพนักงาน, ค่าน้ำ- ค่าไฟ (บางตำแหน่งงาน) 7. ค่าโรงแรม (กรณีปฏิบัติงานนอกพื้นที่) 8. ค่าเบี้ยเลี้ยง (กรณีปฏิบัติงานต่างจังหวัด) 9. ค่าเดินทาง (กรณีปฏิบัติงานนอกสถานที่) 10. ชุดฟอร์มพนักงาน 11. ประกันชีวิตและประกันอุบัติเหตุ 12. ประกันสุขภาพ(ผู้ป่วยใน-ผู้ป่วยนอก) 13. ส่วนลดน้ำมันลิตรละ 1 บาท 14. ตรวจสุขภาพประจำปี 15. เงินช่วยเหลือ กรณีพนักงานและบุคคลในครอบครัวของพนักงานเสียชีวิต 16. กิจกรรมภายใน (ฝึกอบรม, งานเลี้ยงสังสรรค์, กิจกรรมเพื่อสังคม CSR) 17. ค่าเกียรตินิยม อันดับ 1 และอันดับ 2",
+   "posted": "2026-10-20",
+   "expires": "2027-01-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356480",
+   "kind": "อาหารและเครื่องดื่ม",
+   "work": []
   },
   {
    "id": "doe-3355374",
@@ -1660,6 +2175,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 3,
@@ -1669,7 +2185,9 @@ window.JOB_DATA = {
    "posted": "2026-10-19",
    "expires": "2027-01-17",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3355374"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3355374",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
   },
   {
    "id": "doe-3355686",
@@ -1688,6 +2206,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 20,
    "ageMax": 60,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่าประถม ถึง ป.ตรี",
    "hours": "08:30-16:30",
    "openings": 1,
@@ -1697,7 +2216,9 @@ window.JOB_DATA = {
    "posted": "2026-10-19",
    "expires": "2027-01-17",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3355686"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3355686",
+   "kind": "อื่น ๆ",
+   "work": []
   },
   {
    "id": "doe-3353760",
@@ -1716,6 +2237,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 65,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.3, ม.ศ.3 ถึง ป.ตรี",
    "hours": "08:00-17:00",
    "openings": 10,
@@ -1725,7 +2247,42 @@ window.JOB_DATA = {
    "posted": "2026-10-08",
    "expires": "2027-01-06",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3353760"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3353760",
+   "kind": "บริการลูกค้า",
+   "work": [
+    "เข้ากะหรือทำงานกลางคืน"
+   ]
+  },
+  {
+   "id": "partner-3cf4dfeb49",
+   "title": "พนักงานขาย (ประจำสาขาเกตเวย์ เอกมัย BTS เอกมัย) รายได้ไม่ต่ำกว่า 25,000++",
+   "employer": "บริษัท แอ็บโซลูท พีเลทส์ จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตบางกะปิ, เขตปทุมวัน, เขตพระโขนง, เขตคลองเตย, เขตวัฒนา",
+   "function": "การขาย/การตลาด",
+   "payMin": 18000.0,
+   "payMax": 30000.0,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 18000,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "ประกาศระบุว่าไม่จำกัดอายุ",
+   "education": "ม.6",
+   "hours": "",
+   "openings": 2,
+   "forDisabled": false,
+   "description": "ไม่จำกัดเพศ ไม่จำกัดอายุ ไม่จำกัดวุฒิการศึกษา ไม่จำเป็นต้องมีประสบการณ์ มีทักษะการแก้ไขปัญหาเฉพาะหน้าได้ดี มีใจรักการบริการ บุคลิกภาพและมนุษยสัมพันธ์ดี สามารถทำงานภายใต้แรงกดดันได้ รักการออกกำลังกาย รักสุขภาพ",
+   "welfare": "",
+   "posted": "2026-10-08",
+   "expires": null,
+   "source": "JobBKK",
+   "url": "https://www.jobbkk.com/jobs/detailurgent/41142/1389562",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3352703",
@@ -1744,6 +2301,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 60,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "07:00-16:00",
    "openings": 10,
@@ -1753,10 +2311,12 @@ window.JOB_DATA = {
    "posted": "2026-09-30",
    "expires": "2026-12-29",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3352703"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3352703",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
   },
   {
-   "id": "partner-https://www.jobbkk.com/jobs/detail/22123/1389470",
+   "id": "partner-85e433c8c9",
    "title": "ขับรถ รับ-ส่งรถ สาขาสนามบินเชียงใหม่ (โครงการเกษียณสำราญ มีงานทำ)",
    "employer": "บริษัท ไทยเร้นท์อะคาร์ คอร์ปอเรชั่น จำกัด",
    "provinces": [
@@ -1772,6 +2332,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": null,
    "ageMax": null,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ต่ำกว่า ม.6 ถึง ปวส.",
    "hours": "",
    "openings": 1,
@@ -1781,7 +2342,40 @@ window.JOB_DATA = {
    "posted": "2026-08-26",
    "expires": null,
    "source": "JobBKK",
-   "url": "https://www.jobbkk.com/jobs/detail/22123/1389470"
+   "url": "https://www.jobbkk.com/jobs/detail/22123/1389470",
+   "kind": "ขับรถ แม่บ้าน รปภ.",
+   "work": []
+  },
+  {
+   "id": "partner-c35e02f1ac",
+   "title": "พนักงานขาย (ประจำสาขาสีลม คอนเน็ค BTS ช่องนนทรี) รายได้ไม่ต่ำกว่า 25,000++",
+   "employer": "บริษัท แอ็บโซลูท พีเลทส์ จำกัด",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตคลองเตย, เขตบางรัก, เขตปทุมวัน, เขตยานนาวา, เขตสาทร",
+   "function": "การขาย/การตลาด",
+   "payMin": 18000.0,
+   "payMax": 30000.0,
+   "payUnit": "เดือน",
+   "payUnitCorrected": false,
+   "monthly": 18000,
+   "contract": "ประจำ",
+   "ageMin": null,
+   "ageMax": null,
+   "ageNote": "ประกาศระบุว่าไม่จำกัดอายุ",
+   "education": "ม.6",
+   "hours": "",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "ไม่จำกัดเพศ ไม่จำกัดอายุ ไม่จำกัดวุฒิการศึกษา ไม่จำเป็นต้องมีประสบการณ์ มีทักษะการแก้ไขปัญหาเฉพาะหน้าได้ดี มีใจรักการบริการ บุคลิกภาพและมนุษยสัมพันธ์ดี สามารถทำงานภายใต้แรงกดดันได้ รักการออกกำลังกาย รักสุขภาพ",
+   "welfare": "",
+   "posted": "2026-08-26",
+   "expires": null,
+   "source": "JobBKK",
+   "url": "https://www.jobbkk.com/jobs/detailurgent/41142/1389561",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3347125",
@@ -1800,6 +2394,7 @@ window.JOB_DATA = {
    "contract": "ประจำ",
    "ageMin": 60,
    "ageMax": 75,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
    "hours": "",
    "openings": 16,
@@ -1809,7 +2404,9 @@ window.JOB_DATA = {
    "posted": "2026-08-17",
    "expires": "2027-01-14",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3347125"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3347125",
+   "kind": "คลังสินค้า",
+   "work": []
   },
   {
    "id": "doe-3344787",
@@ -1830,6 +2427,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.6, ม.ศ.5 ถึง ป.ตรี",
    "hours": "08:30-17:30",
    "openings": 50,
@@ -1839,7 +2437,9 @@ window.JOB_DATA = {
    "posted": "2026-07-31",
    "expires": "2026-12-28",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3344787"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3344787",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   },
   {
    "id": "doe-3344789",
@@ -1860,6 +2460,7 @@ window.JOB_DATA = {
    "contract": "ชั่วคราว",
    "ageMin": 60,
    "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
    "education": "ม.6, ม.ศ.5 ถึง ป.ตรี",
    "hours": "08:30-17:30",
    "openings": 50,
@@ -1869,35 +2470,9 @@ window.JOB_DATA = {
    "posted": "2026-07-31",
    "expires": "2026-12-28",
    "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3344789"
-  },
-  {
-   "id": "partner-https://www.jobbkk.com/jobs/detail/19259/1230485",
-   "title": "เจ้าหน้าที่บัญชี (สัญญา Contact 3 เดือน) ยินดีรับพนักงานเกษียณอายุ",
-   "employer": "บริษัท ภัทรเฮ้าส์ แอนด์ พร็อพเพอร์ตี้ จำกัด (มหาชน)",
-   "provinces": [
-    "ปทุมธานี"
-   ],
-   "district": "เมืองปทุมธานี",
-   "function": "บัญชี/การเงิน",
-   "payMin": 20000.0,
-   "payMax": 26000.0,
-   "payUnit": "เดือน",
-   "payUnitCorrected": false,
-   "monthly": 20000,
-   "contract": "ชั่วคราว",
-   "ageMin": null,
-   "ageMax": null,
-   "education": "ปริญญาตรี",
-   "hours": "",
-   "openings": 1,
-   "forDisabled": false,
-   "description": "1.รับวางบิล ด้านบัญชี เบิกจ่ายการเงินต่างๆ 2.ตรวจสอบรายงานและแยกค่าใช้จ่ายทุกสิ้นเดือน 3.ตรวจเบิกเงินสดย่อย ประจำวัน/สัปดาห์4.ตรวจเคลีย์ยอดค่าใช้จ่าย5.ตรวจเอกสารเบิกจ่ายเงิน ผู้รับเหมาและช่างของโครงการ6.ตรวจวางบิล ก่อนทำจ่าย7.จัดรายงานเอกสารอื่นๆ8.งานที่ได้รับมอบหมาย",
-   "welfare": "",
-   "posted": "2024-02-02",
-   "expires": null,
-   "source": "JobBKK",
-   "url": "https://www.jobbkk.com/jobs/detail/19259/1230485"
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3344789",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
   }
  ]
 };

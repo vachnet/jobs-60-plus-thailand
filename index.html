@@ -4,156 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23d9b98c'/%3E%3C/svg%3E">
-<title>งานวัย 60+ ทั่วไทย</title>
-<meta name="description" content="รวมประกาศงานที่รับคนอายุ 60 ปีขึ้นไปทั่วประเทศไทย กรองตามจังหวัด ประเภทงาน และค่าจ้าง">
-<style>
-@font-face { font-family: 'Noto Sans Thai'; font-style: normal; font-weight: 400 600; font-stretch: 100%; font-display: swap; src: url(fonts/noto-sans-thai-thai.woff2) format('woff2'); unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC; }
-@font-face { font-family: 'Noto Sans Thai'; font-style: normal; font-weight: 400 600; font-stretch: 100%; font-display: swap; src: url(fonts/noto-sans-thai-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Noto Serif Thai'; font-style: normal; font-weight: 300; font-stretch: 100%; font-display: swap; src: url(fonts/noto-serif-thai-thai.woff2) format('woff2'); unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC; }
-@font-face { font-family: 'Noto Serif Thai'; font-style: normal; font-weight: 300; font-stretch: 100%; font-display: swap; src: url(fonts/noto-serif-thai-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-
-:root {
-  --ink: #4a4741; --muted: #6b675f; --line: #e4dfd6; --edge: #8c867a; --tint: #f8f5f0;
-  --serif: "Noto Serif Thai", Georgia, serif; --ease: cubic-bezier(.23,1,.32,1);
-}
-* { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: #fff; color: var(--ink); font: 1.125rem/1.7 "Noto Sans Thai", Thonburi, "Leelawadee UI", sans-serif; overflow-x: clip; }
-h1, h2, h3, p, ul { margin: 0; }
-h1, h2 { font-family: var(--serif); font-weight: 300; line-height: 1.4; text-wrap: balance; }
-h2 { font-size: clamp(1.9rem, 4vw, 3rem); }
-svg { width: 24px; height: 24px; fill: currentColor; flex: none; }
-a { color: inherit; text-underline-offset: 4px; }
-:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
-section { scroll-margin-top: 24px; }
-
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 8px 28px; font: inherit; font-weight: 500; color: var(--ink); background: #fff; border: 1px solid var(--edge); border-radius: 26px; text-decoration: none; cursor: pointer; transition: background-color .2s var(--ease), transform .14s var(--ease); }
-.btn.main { color: #fff; background: var(--ink); border-color: var(--ink); }
-.btn:active { transform: scale(.97); }
-
-.hero { position: relative; display: flex; flex-direction: column; min-height: min(780px, calc(100svh - 32px)); margin: 16px; padding: 28px 48px 56px; border-radius: 20px; overflow: hidden; background: #f6f0e7; }
-.hero > :not(.scene) { position: relative; }
-.scene { position: absolute; right: 0; bottom: 0; width: auto; height: 100%; min-width: 100%; aspect-ratio: 16 / 9; }
-.scene .sun { animation: rise 2.4s var(--ease) both; }
-@keyframes rise { from { transform: translateY(130px); opacity: 0; } }
-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-nav > a { font-size: 1.375rem; font-weight: 500; }
-nav div { display: flex; gap: 32px; }
-.hero h1 { margin-top: auto; font-size: clamp(2.6rem, 6.4vw, 5.25rem); line-height: 1.35; }
-.hero h1 span { display: block; }
-.hero > p { font-size: clamp(1.125rem, 2vw, 1.375rem); margin: 12px 0 36px; }
-.quick { display: flex; gap: 12px; align-items: end; width: min(520px, 100%); margin-bottom: auto; }
-.quick .field { flex: 1; }
-.quick select { min-height: 52px; border-radius: 26px; padding: 8px 20px; }
-
-.today.wrap { padding-block: 128px 112px; text-align: center; }
-.today p { margin-top: 16px; color: var(--muted); }
-.alert { max-width: 640px; margin: 24px auto 0 !important; padding: 12px 20px; border-radius: 12px; background: #fff4e5; color: #663c00 !important; }
-
-.kinds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 40px 0 128px; }
-.kinds button { display: flex; flex-direction: column; align-items: flex-start; min-height: 184px; padding: 24px; text-align: left; font: inherit; font-size: 1.25rem; line-height: 1.4; color: inherit; background: var(--tint); border: 0; border-radius: 16px; cursor: pointer; transition: background-color .2s var(--ease), color .2s var(--ease), transform .14s var(--ease); }
-.kinds button:active { transform: scale(.98); }
-.kinds svg { width: 32px; height: 32px; margin-bottom: auto; }
-.kinds span { font-size: 1rem; color: var(--muted); }
-.kinds button[aria-pressed=true] { background: var(--ink); color: #fff; }
-.kinds button[aria-pressed=true] span { color: #fff; }
-
-.layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 72px; align-items: start; margin-top: 48px; }
-.filters summary { display: none; }
-.fields, .fields details[open] { display: grid; gap: 24px; }
-.field label { display: block; margin-bottom: 6px; }
-.field small { display: block; margin-top: 6px; color: var(--muted); font-size: 1rem; line-height: 1.5; }
-input:not([type=checkbox]), select { width: 100%; min-height: 52px; padding: 8px 16px; font: inherit; color: inherit; background-color: #fff; border: 1px solid var(--edge); border-radius: 12px; }
-.check { display: flex; gap: 12px; align-items: flex-start; min-height: 44px; cursor: pointer; line-height: 1.5; }
-.check input { width: 24px; height: 24px; flex: none; accent-color: var(--ink); }
-.fields details summary, .job summary { display: list-item; min-height: 44px; padding: 8px 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: 5px; }
-
-.bar { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: end; justify-content: space-between; padding-bottom: 32px; }
-.bar h3 { font-size: 1.375rem; font-weight: 500; }
-.bar .field { width: 230px; }
-.jobs { padding: 0; list-style: none; }
-.job { padding: 40px 0; border-top: 1px solid var(--line); animation: show .3s var(--ease); }
-@keyframes show { from { opacity: 0; } }
-.top { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; }
-.top > div { flex: 1 1 300px; }
-.job h3 { font-size: 1.5rem; font-weight: 500; line-height: 1.45; }
-.top div p { color: var(--muted); }
-.pay { font-size: 1.5rem; font-weight: 500; line-height: 1.45; }
-.pay small { display: block; font-size: 1rem; font-weight: 400; color: var(--muted); }
-.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px 20px; margin: 20px 0; padding: 0; list-style: none; }
-.facts li { display: flex; gap: 10px; }
-.facts svg { color: var(--edge); margin-top: 3px; }
-.note { padding: 10px 16px; margin-bottom: 16px; border-radius: 12px; background: var(--tint); font-size: 1rem; }
-.job details { margin-bottom: 16px; }
-.job details p { max-width: 65ch; white-space: pre-line; overflow-wrap: anywhere; }
-.job details p + p { margin-top: 8px; }
-.foot { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
-.foot span { color: var(--muted); font-size: 1rem; }
-#more { display: flex; margin: 24px auto 0; }
-.empty { padding: 56px 24px; border-radius: 16px; background: var(--tint); text-align: center; }
-.empty .btn { margin-top: 20px; }
-
-.care { margin-top: 128px; padding: 112px 0; background: var(--tint); }
-.care .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; }
-.care ul { display: grid; gap: 20px; padding: 0; margin-top: 32px; list-style: none; }
-.care p { margin-top: 20px; }
-.btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-footer.wrap { padding-block: 40px; color: var(--muted); font-size: 1rem; }
-
-@media (hover: hover) { .btn:hover, .kinds button:hover { background-color: #efe9df; } .btn.main:hover, .kinds button[aria-pressed=true]:hover { background-color: #35332e; } }
-@media (max-width: 899px) {
-  .wrap { padding: 0 20px; }
-  .hero { margin: 8px; padding: 12px 20px 20px; min-height: min(760px, calc(100svh - 16px)); }
-  .hero h1 { margin-top: 28px; }
-  .hero > p { margin: 8px 0 24px; }
-  .scene { min-width: 0; right: auto; left: 62%; translate: -70% 0; }
-  .quick { flex-direction: column; align-items: stretch; margin: auto 0 0; padding: 16px; border-radius: 16px; background: #fff; }
-  nav div a:last-child { display: none; }
-  .today.wrap { padding-block: 80px 72px; }
-  .kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 28px 0 80px; }
-  .kinds button { min-height: 156px; padding: 18px; font-size: 1.125rem; }
-  .layout { grid-template-columns: minmax(0, 1fr); gap: 32px; margin-top: 28px; }
-  .filters { border: 1px solid var(--edge); border-radius: 16px; padding: 0 20px; }
-  .filters > summary { display: list-item; padding: 12px 0; font-weight: 500; cursor: pointer; }
-  .filters > .fields { padding: 12px 0 24px; }
-  .bar .field, .foot .btn { width: 100%; }
-  .job { padding: 32px 0; }
-  .care { margin-top: 80px; padding: 72px 0; }
-  .care .wrap { grid-template-columns: minmax(0, 1fr); gap: 56px; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
-</style>
+<title>งานผู้สูงอายุ 60 ปีขึ้นไป หางานหลังเกษียณทั่วไทย | งานวัย 60+</title>
+<meta name="description" content="รวมประกาศงานที่รับผู้สูงอายุ 60 ปีขึ้นไปทั่วประเทศไทย กรองตามจังหวัด ประเภทงาน อายุ และค่าจ้าง ทุกงานมีลิงก์ไปยังประกาศต้นฉบับ">
+<link rel="canonical" href="https://vachnet.github.io/jobs-60-plus-thailand/">
+<link rel="alternate" type="text/plain" href="llms.txt" title="รายการงานแบบข้อความ">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="งานวัย 60+">
+<meta property="og:title" content="งานผู้สูงอายุ 60 ปีขึ้นไป หางานหลังเกษียณทั่วไทย | งานวัย 60+">
+<meta property="og:description" content="รวมประกาศงานที่รับผู้สูงอายุ 60 ปีขึ้นไปทั่วประเทศไทย กรองตามจังหวัด ประเภทงาน อายุ และค่าจ้าง ทุกงานมีลิงก์ไปยังประกาศต้นฉบับ">
+<meta property="og:url" content="https://vachnet.github.io/jobs-60-plus-thailand/">
+<meta property="og:image" content="https://vachnet.github.io/jobs-60-plus-thailand/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="หญิงสูงวัยสวมงอบยิ้มขณะพายเรือขายผัก">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="images/hero-1.webp" media="(min-width: 600px)">
+<link rel="preload" as="image" href="images/hero-phone-1.webp" media="(max-width: 599px)">
+<!--data:start--><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://vachnet.github.io/jobs-60-plus-thailand/#site", "url": "https://vachnet.github.io/jobs-60-plus-thailand/", "name": "งานวัย 60+", "inLanguage": "th"}, {"@type": "CollectionPage", "url": "https://vachnet.github.io/jobs-60-plus-thailand/", "name": "งานผู้สูงอายุ 60 ปีขึ้นไปทั่วไทย", "inLanguage": "th", "dateModified": "2026-12-25T13:19+07:00", "isPartOf": {"@id": "https://vachnet.github.io/jobs-60-plus-thailand/#site"}, "isBasedOn": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job", "mainEntity": {"@type": "ItemList", "numberOfItems": 78, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "พนักงานทั่วไป (ผู้พิการ) - บริษัท ไอ-เทล คอร์ปอเรชั่น จำกัด สาขาสงขลา", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3371740.html"}, {"@type": "ListItem", "position": 2, "name": "พนักงานทั่วไป (คนพิการ) - บริษัท เจอีดี เอ็กซ์เพรส จำกัด (สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3371840.html"}, {"@type": "ListItem", "position": 3, "name": "คนทำความสะอาด - บริษัท สงวนวงษ์อุตสาหกรรม จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3371529.html"}, {"@type": "ListItem", "position": 4, "name": "ผู้ดูแลผู้สูงอายุ - ห้างหุ้นส่วนจำกัด พูลชัยทวีกิจ", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3371625.html"}, {"@type": "ListItem", "position": 5, "name": "แม่บ้าน - บริษัท สหชัยซีฟู้ด จำกัด เจ้าหน้าที่", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3370894.html"}, {"@type": "ListItem", "position": 6, "name": "ชงกาแฟสด - บริษัท ซี.เจ. เอ็กซ์เพรส กรุ๊ป จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3370897.html"}, {"@type": "ListItem", "position": 7, "name": "พนักงานทั่วไป (ผู้สูงอายุ) - บริษัท ส่งเสริมอินเตอร์คูลสเตนเลส จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3370932.html"}, {"@type": "ListItem", "position": 8, "name": "พนักงานรักษาความปลอดภัย(รปภ) - บริษัท ไชยพล (ชั่งเอี๊ยะ) จำกัด (ชลบุรี)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3370821.html"}, {"@type": "ListItem", "position": 9, "name": "แรงงานทั่วไป - บริษัท โกลเด้นไลน์ บิสซิเนส จำกัด(เพชรบูรณ์)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3369332.html"}, {"@type": "ListItem", "position": 10, "name": "แรงานทั่วไป - บริษัท ทุ่งคาคอนกรีต จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3369336.html"}, {"@type": "ListItem", "position": 11, "name": "แรงงานทั่วไป (ผู้สูงอายุ) - บริษัทร่วมใจมอเตอร์เซลล์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3369154.html"}, {"@type": "ListItem", "position": 12, "name": "พนักงานทั่วไป (ผู้สูงอายุ) - บริษัท ซี.เจ. เอ็กซ์เพรส กรุ๊ป จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3368970.html"}, {"@type": "ListItem", "position": 13, "name": "พนักงานผู้สูงอายุชำนาญงานเฉพาะทางด้านวิศวกรรมโยธา - องค์การบริหารส่วนจังหวัดเชียงใหม่", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/state-438117.html"}, {"@type": "ListItem", "position": 14, "name": "พนักงานบรรจุ - บริษัท เพชรดำฟู้ดส์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3367968.html"}, {"@type": "ListItem", "position": 15, "name": "พนักงานทั่วไป - บริษัท อุตสาหกรรมน้ำตาลอีสาน จำกัด สาขากาฬสินธุ์", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3367978.html"}, {"@type": "ListItem", "position": 16, "name": "ขับรถ รับ-ส่งรถ สาขาสนามบินภูเก็ต (โครงการเกษียณสำราญ มีงานทำ) - บริษัท ไทยเร้นท์อะคาร์ คอร์ปอเรชั่น จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/partner-6d754df57a.html"}, {"@type": "ListItem", "position": 17, "name": "ช่างเทคนิค ช่างประจำอาคาร - บริษัท รักษาความปลอดภัย กรุงไทยธุรกิจบริการ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3366551.html"}, {"@type": "ListItem", "position": 18, "name": "แรงงานทั่วไป (ผู้สูงอายุ) - บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส )", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3366131.html"}, {"@type": "ListItem", "position": 19, "name": "แม่บ้าน - บ้านส่วนบุคคล", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3365888.html"}, {"@type": "ListItem", "position": 20, "name": "พนักงาน Part time ปีใหม่ - บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3365706.html"}, {"@type": "ListItem", "position": 21, "name": "พนักงานประจำร้าน (Part-Time) - บริษัท ปิโตรเลียมไทยคอร์ปอเรชั่น จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3365467.html"}, {"@type": "ListItem", "position": 22, "name": "พนักงานทั่วไป - ห้างหุ้นส่วนจำกัด แม่กลองคอนกรีต", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3365088.html"}, {"@type": "ListItem", "position": 23, "name": "พนักงานบริการ(ผู้สูงอายุ) - บจก.เซ็นเตอร์พอยท์ เฟอร์รี่ (ท่าเรือเซ็นเตอร์พอยท์)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3364668.html"}, {"@type": "ListItem", "position": 24, "name": "พนักงานผลิต - บริษัท เจย์พีร์ ธุรกิจเกษตร จำกัด สาขาศรีสำโรง", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3364919.html"}, {"@type": "ListItem", "position": 25, "name": "พนักงานขาย - ธนาคารกรุงศรีอยุธยา จำกัด มหาชน", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3364372.html"}, {"@type": "ListItem", "position": 26, "name": "พนักงานทั่วไป - บริษัท โกลเด้นไลน์ บิสซิเนส จำกัด(เพชรบูรณ์)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3364040.html"}, {"@type": "ListItem", "position": 27, "name": "พนักงานขายอาหารทะเล (ห้าง) - บจก.บิ๊กซี ซูเปอร์เซ็นเตอร์ (มหาชน) สาขาแฟชั่นไอแลนด์", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3363217.html"}, {"@type": "ListItem", "position": 28, "name": "เจ้าหน้าที่ปฏิบัติงานตามโครงการ(ผู้สูงอายุ) - สำนักงานจัดหางานจังหวัดชลบุรี", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3363294.html"}, {"@type": "ListItem", "position": 29, "name": "ผู้จัดการทั่วไป - บริษัท สันติอีซูซุเพชรบูรณ์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3362254.html"}, {"@type": "ListItem", "position": 30, "name": "พนักงานบริการลูกค้า - บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส )", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3362078.html"}, {"@type": "ListItem", "position": 31, "name": "บาริสต้า - บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส )", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3362079.html"}, {"@type": "ListItem", "position": 32, "name": "พนักงานจัดเรียงสินค้า - บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส )", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3362082.html"}, {"@type": "ListItem", "position": 33, "name": "เจ้าหน้าที่คัดแยกของ - บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส )", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3362084.html"}, {"@type": "ListItem", "position": 34, "name": "พนักงานชงเครื่องดื่ม - บริษัท ซีเจ มอร์ จำกัด สาขาถนนวัดชัยมงคล", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3361516.html"}, {"@type": "ListItem", "position": 35, "name": "Assistant Chief Engineer - บริษัท ภูล๊อก จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3361673.html"}, {"@type": "ListItem", "position": 36, "name": "พนง.ประจำร้านกาแฟ - บริษัท ซี.เจ. เอ็กซ์เพรส กรุ๊ป จำกัด (สาขาสวนแตง)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3361433.html"}, {"@type": "ListItem", "position": 37, "name": "พนักงานประจำร้าน - บริษัท ยิ่งยง มินิมาร์ท จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3359755.html"}, {"@type": "ListItem", "position": 38, "name": "พนักงานดูแลความปลอดภัย, พนักงานรักษาความปลอดภัย(ยาม) - ไทยไพศาลสลักภัณฑ์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3360129.html"}, {"@type": "ListItem", "position": 39, "name": "บาริสต้า - บริษัท แฮปปี้ เนสท์ สเปซ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3359175.html"}, {"@type": "ListItem", "position": 40, "name": "พนักงานประจำสาขา - บริษัท แมคไทย จำกัด(ร้านแมคโดนัลท์ สาขามีโชคพลาซ่า)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3358670.html"}, {"@type": "ListItem", "position": 41, "name": "Sales (เซลล์) - บริษัท ชื่นชมทวีรัตน์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3358475.html"}, {"@type": "ListItem", "position": 42, "name": "พนักงานจัดส่งสินค้า+ยกสินค้า - บริษัท ชื่นชมทวีรัตน์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3358476.html"}, {"@type": "ListItem", "position": 43, "name": "คนสวน - บริษัท เอส วี โพลิเมอร์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3358499.html"}, {"@type": "ListItem", "position": 44, "name": "Assistant Data Analyst - บริษัท ดาต้าโปร บิวสิเนส จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3358373.html"}, {"@type": "ListItem", "position": 45, "name": "รับสมัครเซลล์อสังหาริมทรัพย์ - บริษัท ซ่างเหอ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/partner-5c278d5981.html"}, {"@type": "ListItem", "position": 46, "name": "หัวหน้าแผนก QA/QC - บริษัท สหฟาร์ม จำกัด ลพบุรี", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3357725.html"}, {"@type": "ListItem", "position": 47, "name": "พนักงานบริการ(ผู้สูงอายุ) - บริษัท เมเจอร์ ซีนีเพล็กซ์ กรุ้ป จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3357118.html"}, {"@type": "ListItem", "position": 48, "name": "Service Staff - พนักงานบริการในร้านอาหาร - บริษัท แบล็คแคนยอน (ประเทศไทย) จำกัด (สนง.ใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356513.html"}, {"@type": "ListItem", "position": 49, "name": "พนักงานบริการลูกค้าต่างชาติ - บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356520.html"}, {"@type": "ListItem", "position": 50, "name": "พ่อครัว/แม่ครัว - บริษัท แบล็คแคนยอน (ประเทศไทย) จำกัด (สนง.ใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356530.html"}, {"@type": "ListItem", "position": 51, "name": "พนักงานชงกาแฟ (บาริสต้า) - บริษัท บิซิเนส เซอร์วิสเซส อัลไลแอนซ์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356587.html"}, {"@type": "ListItem", "position": 52, "name": "พนักงานทั่วไป (ผู้สูงอายุ) - บริษัท ซีพีแอ๊กซ์ตร้า จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356601.html"}, {"@type": "ListItem", "position": 53, "name": "พนักงานประจำร้าน - บริษัท แมคไทย จำกัด (สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356626.html"}, {"@type": "ListItem", "position": 54, "name": "พนักงานดูแลพื้นที่ขาย - บริษัท ซีพี ออลล์ จำกัด (มหาชน) (สนญ.)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356629.html"}, {"@type": "ListItem", "position": 55, "name": "พนักงานดูแลลานจอดรถ - บริษัท ซีพี ออลล์ จำกัด (มหาชน) (สนญ.)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356634.html"}, {"@type": "ListItem", "position": 56, "name": "พนักงานบริการโรงภาพยนต์ - บริษัท เมเจอร์ ซีนีเพล็กซ์ กรุ้ป จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356664.html"}, {"@type": "ListItem", "position": 57, "name": "พนักงานขาย - บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356727.html"}, {"@type": "ListItem", "position": 58, "name": "พนักงานบริการ พนักงานรับรถ - บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356729.html"}, {"@type": "ListItem", "position": 59, "name": "Customer Service - บริษัท ทรู ทัช จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356477.html"}, {"@type": "ListItem", "position": 60, "name": "พนักงานบริการ Part-Time - บริษัท แฮปปี้ เนสท์ สเปซ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356478.html"}, {"@type": "ListItem", "position": 61, "name": "พนักงานแผนกอาหารสด - บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356481.html"}, {"@type": "ListItem", "position": 62, "name": "บาริสต้า - บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356482.html"}, {"@type": "ListItem", "position": 63, "name": "พนักงานแผนกจัดเรียงสินค้า - บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356483.html"}, {"@type": "ListItem", "position": 64, "name": "พนักงานจัดเรียง - บริษัท อินเด็กช์ ลิฟวิ่งมอลล์ จำกัด (สนญ.)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356437.html"}, {"@type": "ListItem", "position": 65, "name": "พนักงานบริการ - บริษัท แฮปปี้ เนสท์ สเปซ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356468.html"}, {"@type": "ListItem", "position": 66, "name": "พนักงานขาย - บริษัท สห ลอว์สัน จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356469.html"}, {"@type": "ListItem", "position": 67, "name": "พนักงานบริการ - บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356470.html"}, {"@type": "ListItem", "position": 68, "name": "บาริสต้า - บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3356480.html"}, {"@type": "ListItem", "position": 69, "name": "แรงงานทั่วไป - บริษัท ไทยอุตสาหกรรมน้ำตาล จำกัด สาขาบึงสามพัน", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3355374.html"}, {"@type": "ListItem", "position": 70, "name": "เจ้าหน้าที่คนพิการ - โรงพยาบาลป่าโมก", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3355686.html"}, {"@type": "ListItem", "position": 71, "name": "พนักงานบริการลูกค้า - บริษัท แมคไทย จำกัด (สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3353760.html"}, {"@type": "ListItem", "position": 72, "name": "พนักงานขาย (ประจำสาขาเกตเวย์ เอกมัย BTS เอกมัย) รายได้ไม่ต่ำกว่า 25,000++ - บริษัท แอ็บโซลูท พีเลทส์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/partner-3cf4dfeb49.html"}, {"@type": "ListItem", "position": 73, "name": "แม่บ้าน (สำนักงาน) - บริษัท รักษาความปลอดภัย ซีบีเอ็ม แฟซิลิตี้ส์ แมนเนจเม้นท์ (ไทยแลนด์) จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3352703.html"}, {"@type": "ListItem", "position": 74, "name": "ขับรถ รับ-ส่งรถ สาขาสนามบินเชียงใหม่ (โครงการเกษียณสำราญ มีงานทำ) - บริษัท ไทยเร้นท์อะคาร์ คอร์ปอเรชั่น จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/partner-85e433c8c9.html"}, {"@type": "ListItem", "position": 75, "name": "พนักงานขาย (ประจำสาขาสีลม คอนเน็ค BTS ช่องนนทรี) รายได้ไม่ต่ำกว่า 25,000++ - บริษัท แอ็บโซลูท พีเลทส์ จำกัด", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/partner-c35e02f1ac.html"}, {"@type": "ListItem", "position": 76, "name": "พนักงานเรียงสินค้า(ผู้สูงอายุ) - บริษัท ชอยส์ มินิ สโตร์ จำกัด (7-11 สำนักงานใหญ่)", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3347125.html"}, {"@type": "ListItem", "position": 77, "name": "Telesales (พนักงานขาย) - ธนาคารกรุงศรีอยุธยา จำกัด มหาชน", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3344787.html"}, {"@type": "ListItem", "position": 78, "name": "direct sale (พนักงานขาย) - ธนาคารกรุงศรีอยุธยา จำกัด มหาชน", "url": "https://vachnet.github.io/jobs-60-plus-thailand/jobs/doe-3344789.html"}]}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "อายุ 60 ปีขึ้นไป ทำงานอะไรได้บ้าง", "acceptedAnswer": {"@type": "Answer", "text": "ข้อมูลวันที่ 25 ธ.ค. 2569 มี 78 ประกาศที่รับคนอายุ 60 ปีขึ้นไป เปิดรับรวม 1,240 คน กลุ่มงานที่พบมากที่สุดคือ การขาย/การตลาด (21 งาน), โรงงาน/ผลิต/ควบคุมคุณภาพ (17 งาน), ส่งเอกสาร-ผลิตภัณฑ์/ขับรถ/แม่บ้าน/รปภ. (10 งาน), อาหารและเครื่องดื่ม (8 งาน), บริการลูกค้า (8 งาน)"}}, {"@type": "Question", "name": "จังหวัดไหนมีงานผู้สูงอายุมากที่สุด", "acceptedAnswer": {"@type": "Answer", "text": "จังหวัดที่มีประกาศมากที่สุดคือ กรุงเทพมหานคร (43 งาน), เชียงใหม่ (7 งาน), ชลบุรี (4 งาน), เพชรบูรณ์ (4 งาน), ขอนแก่น (4 งาน) บริษัทใหญ่บางแห่งลงประกาศที่กรุงเทพฯ แต่รับหลายสาขา จึงควรโทรถามสาขาใกล้บ้าน"}}, {"@type": "Question", "name": "งานผู้สูงอายุได้ค่าจ้างเท่าไร", "acceptedAnswer": {"@type": "Answer", "text": "ค่าจ้างเริ่มต้นในประกาศ: งานรายชั่วโมงค่ากลาง 50 บาท (ต่ำสุด 45 สูงสุด 50 จาก 12 งาน), งานรายวันค่ากลาง 378 บาท (ต่ำสุด 320 สูงสุด 600 จาก 31 งาน), งานรายเดือนค่ากลาง 12,000 บาท (ต่ำสุด 9,000 สูงสุด 30,000 จาก 34 งาน)"}}, {"@type": "Question", "name": "สมัครงานอย่างไร เสียค่าใช้จ่ายไหม", "acceptedAnswer": {"@type": "Answer", "text": "กดปุ่ม \"ดูประกาศต้นฉบับและสมัคร\" ในงานที่สนใจ แล้วติดต่อนายจ้างตามประกาศ การหางานผ่านกรมการจัดหางานไม่มีค่าใช้จ่าย ถ้ามีคนขอเงินค่าสมัคร อย่าโอน และแจ้งสายด่วน 1694"}}, {"@type": "Question", "name": "ข้อมูลงานมาจากไหน", "acceptedAnswer": {"@type": "Answer", "text": "มาจากเว็บไทยมีงานทำ ของกรมการจัดหางาน และเว็บพันธมิตร เช่น JobBKK ทุกงานมีลิงก์ไปยังประกาศต้นฉบับ เว็บนี้ไม่ใช่เว็บของหน่วยงานรัฐ"}}]}]}</script><!--data:end-->
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header class="hero" id="top">
-  <svg class="scene" viewBox="0 0 1600 900" aria-hidden="true">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf7f2"/><stop offset=".62" stop-color="#f3e6d3"/><stop offset="1" stop-color="#ead6bb"/></linearGradient>
-        <linearGradient id="sunfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dcb4"/><stop offset="1" stop-color="#dfb887"/></linearGradient>
-        <linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfcfb9"/><stop offset="1" stop-color="#eee0cb"/></linearGradient>
-        <linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9bba6"/><stop offset="1" stop-color="#e4d6c1"/></linearGradient>
-        <linearGradient id="r3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9a08e"/><stop offset="1" stop-color="#cfc3b0"/></linearGradient>
-      </defs>
-      <rect width="1600" height="900" fill="url(#sky)"/>
-      <circle class="sun" cx="1120" cy="430" r="150" fill="url(#sunfill)"/>
-      <path fill="url(#r1)" d="M0 640C140 610 230 560 360 575S560 640 700 610 900 480 1030 500 1200 600 1330 570 1500 490 1600 500V900H0Z"/>
-      <path fill="url(#r2)" d="M0 730C180 690 300 700 460 715S760 700 900 650 1110 600 1240 650 1450 690 1600 630V900H0Z"/>
-      <path fill="url(#r3)" d="M0 830C220 790 420 800 640 815S1000 800 1160 760 1440 740 1600 770V900H0Z"/>
-    </svg>
-  <nav aria-label="เมนูหลัก"><a href="#top">งานวัย 60+</a><div><a href="#find">หางาน</a><a href="#care">ก่อนสมัคร</a></div></nav>
+  <picture class="scene"><source media="(max-width: 599px)" srcset="images/hero-phone-1.webp"><img src="images/hero-1.webp" width="1600" height="1000" fetchpriority="high" alt="หญิงสูงวัยสวมงอบยิ้มขณะพายเรือขายผัก"></picture>
+  <button class="pause" id="pause" type="button" aria-label="หยุดภาพสไลด์"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg></button>
+  <nav aria-label="เมนูหลัก"><a href="#top">งานวัย 60+</a><div class="sizes" role="group" aria-label="ขนาดตัวอักษร"><button type="button" value="1" aria-label="ตัวอักษรปกติ">ก</button><button type="button" value="2" aria-label="ตัวอักษรใหญ่">ก</button><button type="button" value="3" aria-label="ตัวอักษรใหญ่มาก">ก</button></div><div class="links"><a href="#find">หางาน</a><a href="prepare.html">เตรียมตัวสมัคร</a><a href="rights.html">สิทธิของคุณ</a></div></nav>
   <h1><span>งานที่ใช่</span><span>ในวัย 60+</span></h1>
-  <p>รวมงานทั่วไทยที่ยินดีรับคุณ</p>
+  <p>รวมงานผู้สูงอายุและงานหลังเกษียณ<span style="white-space:nowrap">ทั่วไทย</span> ที่ยินดีรับคนอายุ 60 ปีขึ้นไป</p>
   <form class="quick" id="quick"><div class="field"><label for="place">อยากทำงานที่จังหวัดไหน</label><select id="place"></select></div><button class="btn main">ดูงาน</button></form>
 </header>
 <main>
   <section class="today wrap">
-    <h2 id="total"></h2>
-    <p id="updated"></p>
+    <h2 id="total"><!--total:start-->มี 78 งาน เปิด⁠รับ 1,240 คน<!--total:end--></h2>
+    <p id="updated"><!--updated:start-->อัปเดต 25 ธ.ค. 2569 เวลา 13:19 น.<!--updated:end--></p>
+    <p id="fresh" hidden></p>
+    <div class="btns center"><button class="btn main" id="help" type="button">ช่วยเลือกงานให้ฉัน</button></div>
     <p class="alert" id="stale" role="status" hidden></p>
-    <noscript><p class="alert">หน้านี้ต้องเปิดใช้ JavaScript</p></noscript>
+    <noscript><p class="alert">ตัวกรองต้องเปิดใช้ JavaScript แต่ดูงานทั้งหมดด้านล่างได้</p></noscript>
   </section>
   <section class="wrap" aria-labelledby="kinds-label">
     <h2 id="kinds-label">อยากทำงานแบบไหน</h2>
@@ -161,11 +50,13 @@ footer.wrap { padding-block: 40px; color: var(--muted); font-size: 1rem; }
   </section>
   <section class="wrap" id="find" aria-labelledby="find-label">
     <h2 id="find-label">งานที่เปิดรับตอนนี้</h2>
+    <div class="chips" id="chips" role="group" aria-label="ตัวเลือกด่วน"></div>
+    <p class="alert" id="say" role="status" hidden></p>
     <div class="layout">
     <details class="filters" id="filters" open>
       <summary>ตัวกรอง จังหวัด ค่าจ้าง อายุ</summary>
       <form class="fields" id="form" aria-label="ตัวกรองงาน">
-        <div class="field"><label for="q">ค้นหา</label><input id="q" type="search" autocomplete="off" aria-describedby="q-help"><small id="q-help">ชื่องาน บริษัท หรืออำเภอ</small></div>
+        <div class="field"><label for="q">ค้นหา</label><input id="q" type="search" autocomplete="off" aria-describedby="q-help"><small id="q-help">ชื่องาน บริษัท หรืออำเภอ</small><button class="btn" id="mic" type="button" hidden>พูดเพื่อค้นหา</button></div>
         <div class="field"><label for="province">จังหวัด</label><select id="province"></select></div>
         <label class="check" id="branches-row" hidden><input id="branches" type="checkbox" checked><span>รวมบริษัทใหญ่ที่อาจมีสาขาในจังหวัดนี้</span></label>
         <div class="field"><label for="age">อายุของคุณ</label><input id="age" type="number" inputmode="numeric" min="60" max="99"></div>
@@ -184,14 +75,97 @@ footer.wrap { padding-block: 40px; color: var(--muted); font-size: 1rem; }
     <div>
       <div class="bar">
         <h3 id="count" role="status"></h3>
-        <div class="field"><label for="sort">เรียงตาม</label><select id="sort"><option value="posted">ประกาศใหม่ก่อน</option><option value="monthly">ค่าจ้างสูงก่อน</option><option value="openings">รับหลายคนก่อน</option></select></div>
+        <div class="field sort"><label for="sort">เรียงตาม</label><select id="sort"><option value="posted">ประกาศใหม่ก่อน</option><option value="monthly">ค่าจ้างสูงก่อน</option><option value="openings">รับหลายคนก่อน</option><option value="expires">ใกล้ปิดรับก่อน</option></select></div>
       </div>
-      <ul class="jobs" id="jobs"></ul>
+      <div class="near" id="near" role="status" hidden></div>
+      <ul class="jobs" id="jobs"><!--jobs:start--><li class="job"><h3><a href="jobs/doe-3371740.html">พนักงานทั่วไป (ผู้พิการ)</a></h3><p>บริษัท ไอ-เทล คอร์ปอเรชั่น จำกัด สาขาสงขลา, สงขลา, 10,000 บาท/เดือน, อายุ 18-60 ปี, ประจำ, รับ 2 คน, ปิดรับ 25 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371740">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3371840.html">พนักงานทั่วไป (คนพิการ)</a></h3><p>บริษัท เจอีดี เอ็กซ์เพรส จำกัด (สำนักงานใหญ่), สงขลา, 380 บาท/วัน, อายุ 18-60 ปี, ประจำ, รับ 1 คน, ปิดรับ 25 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371840">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3371529.html">คนทำความสะอาด</a></h3><p>บริษัท สงวนวงษ์อุตสาหกรรม จำกัด, นครราชสีมา, 359 บาท/วัน, อายุ 61-67 ปี, ประจำ, รับ 1 คน, ปิดรับ 26 ธ.ค. 2569</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371529">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3371625.html">ผู้ดูแลผู้สูงอายุ</a></h3><p>ห้างหุ้นส่วนจำกัด พูลชัยทวีกิจ, พะเยา, 10,000 บาท/เดือน, อายุ 60-68 ปี, ประจำ, รับ 1 คน, ปิดรับ 15 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3371625">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3370894.html">แม่บ้าน</a></h3><p>บริษัท สหชัยซีฟู้ด จำกัด เจ้าหน้าที่, สมุทรสงคราม, 358 บาท/วัน, อายุ 60-70 ปี, ประจำ, รับ 1 คน, ปิดรับ 23 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370894">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3370897.html">ชงกาแฟสด</a></h3><p>บริษัท ซี.เจ. เอ็กซ์เพรส กรุ๊ป จำกัด, สมุทรสงคราม, 358 บาท/วัน, อายุ 60-70 ปี, ประจำ, รับ 2 คน, ปิดรับ 23 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370897">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3370932.html">พนักงานทั่วไป (ผู้สูงอายุ)</a></h3><p>บริษัท ส่งเสริมอินเตอร์คูลสเตนเลส จำกัด, สิงห์บุรี, 10,000 บาท/เดือน, อายุ 60-75 ปี, ประจำ, รับ 5 คน, ปิดรับ 23 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370932">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3370821.html">พนักงานรักษาความปลอดภัย(รปภ)</a></h3><p>บริษัท ไชยพล (ชั่งเอี๊ยะ) จำกัด (ชลบุรี), ชลบุรี, 14,000 บาท/เดือน, อายุ 60-70 ปี, ประจำ, รับ 3 คน, ปิดรับ 22 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3370821">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3369332.html">แรงงานทั่วไป</a></h3><p>บริษัท โกลเด้นไลน์ บิสซิเนส จำกัด(เพชรบูรณ์), เพชรบูรณ์, 349 บาท/วัน, อายุ 60-70 ปี, ประจำ, รับ 2 คน, ปิดรับ 17 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369332">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3369336.html">แรงานทั่วไป</a></h3><p>บริษัท ทุ่งคาคอนกรีต จำกัด, ชุมพร, 351 บาท/วัน, อายุ 60-69 ปี, ประจำ, รับ 1 คน, ปิดรับ 17 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369336">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3369154.html">แรงงานทั่วไป (ผู้สูงอายุ)</a></h3><p>บริษัทร่วมใจมอเตอร์เซลล์ จำกัด, เลย, 320 บาท/วัน, อายุ 60-75 ปี, ประจำ, รับ 4 คน, ปิดรับ 16 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3369154">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3368970.html">พนักงานทั่วไป (ผู้สูงอายุ)</a></h3><p>บริษัท ซี.เจ. เอ็กซ์เพรส กรุ๊ป จำกัด, ราชบุรี, 347 บาท/วัน, อายุ 60-75 ปี, ประจำ, รับ 1 คน, ปิดรับ 15 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3368970">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/state-438117.html">พนักงานผู้สูงอายุชำนาญงานเฉพาะทางด้านวิศวกรรมโยธา</a></h3><p>องค์การบริหารส่วนจังหวัดเชียงใหม่, เชียงใหม่, 30,000 บาท/เดือน, อายุ 60 ปีขึ้นไป, ชั่วคราว, รับ 1 คน, ปิดรับ 30 ธ.ค. 2569</p><p>อ้างอิง: <a href="https://www.thaijobsgov.com/438117/">ประกาศต้นฉบับ ThaiJobsGov</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3367968.html">พนักงานบรรจุ</a></h3><p>บริษัท เพชรดำฟู้ดส์ จำกัด, กาฬสินธุ์, 349 บาท/วัน, อายุ 60-75 ปี, ประจำ, รับ 1 คน, ปิดรับ 25 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3367968">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3367978.html">พนักงานทั่วไป</a></h3><p>บริษัท อุตสาหกรรมน้ำตาลอีสาน จำกัด สาขากาฬสินธุ์, กาฬสินธุ์, 349 บาท/วัน, อายุ 60-75 ปี, ประจำ, รับ 1 คน, ปิดรับ 25 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3367978">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/partner-6d754df57a.html">ขับรถ รับ-ส่งรถ สาขาสนามบินภูเก็ต (โครงการเกษียณสำราญ มีงานทำ)</a></h3><p>บริษัท ไทยเร้นท์อะคาร์ คอร์ปอเรชั่น จำกัด, ภูเก็ต, 12,000-17,000 บาท/เดือน, รับผู้สูงอายุ ไม่ระบุช่วงอายุ, ชั่วคราว, รับ 1 คน</p><p>อ้างอิง: <a href="https://www.jobbkk.com/jobs/detail/22123/1389473">ประกาศต้นฉบับ JobBKK</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3366551.html">ช่างเทคนิค ช่างประจำอาคาร</a></h3><p>บริษัท รักษาความปลอดภัย กรุงไทยธุรกิจบริการ จำกัด, กรุงเทพมหานคร, 18,200 บาท/เดือน, อายุ 21-60 ปี, ประจำ, รับ 20 คน, ปิดรับ 2 มี.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3366551">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3366131.html">แรงงานทั่วไป (ผู้สูงอายุ)</a></h3><p>บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส ), กรุงเทพมหานคร, 50 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 30 คน, ปิดรับ 28 ธ.ค. 2569</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3366131">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3365888.html">แม่บ้าน</a></h3><p>บ้านส่วนบุคคล, กรุงเทพมหานคร, 12,000 บาท/เดือน, รับผู้สูงอายุ ไม่ระบุช่วงอายุ, ประจำ, รับ 1 คน, ปิดรับ 25 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365888">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3365706.html">พนักงาน Part time ปีใหม่</a></h3><p>บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน), กรุงเทพมหานคร, 450 บาท/วัน, อายุ 60-65 ปี, พาร์ทไทม์, รับ 20 คน, ปิดรับ 24 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365706">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3365467.html">พนักงานประจำร้าน (Part-Time)</a></h3><p>บริษัท ปิโตรเลียมไทยคอร์ปอเรชั่น จำกัด, กรุงเทพมหานคร นครราชสีมา ชัยนาท อ่างทอง ขอนแก่น ปราจีนบุรี สระแก้ว บุรีรัมย์ ชลบุรี ชัยภูมิ ปทุมธานี พระนครศรีอยุธยา, 450 บาท/วัน, อายุ 60-75 ปี, พาร์ทไทม์, รับ 37 คน, ปิดรับ 31 ธ.ค. 2569</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365467">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3365088.html">พนักงานทั่วไป</a></h3><p>ห้างหุ้นส่วนจำกัด แม่กลองคอนกรีต, สมุทรสงคราม, 358 บาท/วัน, อายุ 60-70 ปี, ประจำ, รับ 1 คน, ปิดรับ 22 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3365088">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3364668.html">พนักงานบริการ(ผู้สูงอายุ)</a></h3><p>บจก.เซ็นเตอร์พอยท์ เฟอร์รี่ (ท่าเรือเซ็นเตอร์พอยท์), ตราด, 14,000 บาท/เดือน, อายุ 60-75 ปี, ประจำ, รับ 1 คน, ปิดรับ 21 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364668">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3364919.html">พนักงานผลิต</a></h3><p>บริษัท เจย์พีร์ ธุรกิจเกษตร จำกัด สาขาศรีสำโรง, สุโขทัย, 347 บาท/วัน, อายุ 60-65 ปี, ประจำ, รับ 4 คน, ปิดรับ 21 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364919">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3364372.html">พนักงานขาย</a></h3><p>ธนาคารกรุงศรีอยุธยา จำกัด มหาชน, กรุงเทพมหานคร ขอนแก่น เชียงใหม่, 18,000 บาท/เดือน, อายุ 18-70 ปี, ชั่วคราว, รับ 100 คน, ปิดรับ 18 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364372">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3364040.html">พนักงานทั่วไป</a></h3><p>บริษัท โกลเด้นไลน์ บิสซิเนส จำกัด(เพชรบูรณ์), เพชรบูรณ์, 10,470 บาท/เดือน, อายุ 18-64 ปี, ประจำ, รับ 1 คน, ปิดรับ 17 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3364040">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3363217.html">พนักงานขายอาหารทะเล (ห้าง)</a></h3><p>บจก.บิ๊กซี ซูเปอร์เซ็นเตอร์ (มหาชน) สาขาแฟชั่นไอแลนด์, กรุงเทพมหานคร, 12,000 บาท/เดือน, อายุ 60-65 ปี, ประจำ, รับ 1 คน, ปิดรับ 15 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3363217">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3363294.html">เจ้าหน้าที่ปฏิบัติงานตามโครงการ(ผู้สูงอายุ)</a></h3><p>สำนักงานจัดหางานจังหวัดชลบุรี, ชลบุรี, 9,000 บาท/เดือน, อายุ 60-80 ปี, ชั่วคราว, รับ 1 คน, ปิดรับ 15 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3363294">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3362254.html">ผู้จัดการทั่วไป</a></h3><p>บริษัท สันติอีซูซุเพชรบูรณ์ จำกัด, เพชรบูรณ์, 15,000 บาท/เดือน, อายุ 60-70 ปี, ประจำ, รับ 1 คน, ปิดรับ 11 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362254">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3362078.html">พนักงานบริการลูกค้า</a></h3><p>บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส ), กรุงเทพมหานคร, 12,000 บาท/เดือน, อายุ 60-65 ปี, ชั่วคราว, รับ 25 คน, ปิดรับ 10 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362078">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3362079.html">บาริสต้า</a></h3><p>บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส ), กรุงเทพมหานคร, 12,000 บาท/เดือน, อายุ 60-65 ปี, ชั่วคราว, รับ 25 คน, ปิดรับ 10 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362079">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3362082.html">พนักงานจัดเรียงสินค้า</a></h3><p>บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส ), กรุงเทพมหานคร, 12,000 บาท/เดือน, อายุ 60-65 ปี, ชั่วคราว, รับ 25 คน, ปิดรับ 10 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362082">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3362084.html">เจ้าหน้าที่คัดแยกของ</a></h3><p>บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส ), กรุงเทพมหานคร, 12,000 บาท/เดือน, อายุ 60-65 ปี, ชั่วคราว, รับ 25 คน, ปิดรับ 10 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3362084">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3361516.html">พนักงานชงเครื่องดื่ม</a></h3><p>บริษัท ซีเจ มอร์ จำกัด สาขาถนนวัดชัยมงคล, สมุทรปราการ, 50 บาท/ชั่วโมง, อายุ 60-78 ปี, พาร์ทไทม์, รับ 1 คน, ปิดรับ 9 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361516">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3361673.html">Assistant Chief Engineer</a></h3><p>บริษัท ภูล๊อก จำกัด, เชียงราย, 352 บาท/วัน, อายุ 60-80 ปี, ประจำ, รับ 1 คน, ปิดรับ 9 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361673">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3361433.html">พนง.ประจำร้านกาแฟ</a></h3><p>บริษัท ซี.เจ. เอ็กซ์เพรส กรุ๊ป จำกัด (สาขาสวนแตง), สุพรรณบุรี, 355 บาท/วัน, อายุ 60-80 ปี, ประจำ, รับ 2 คน, ปิดรับ 8 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3361433">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3359755.html">พนักงานประจำร้าน</a></h3><p>บริษัท ยิ่งยง มินิมาร์ท จำกัด, อุบลราชธานี ศรีสะเกษ สุรินทร์ อำนาจเจริญ, 50 บาท/ชั่วโมง, อายุ 60-68 ปี, ประจำ, รับ 5 คน, ปิดรับ 3 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3359755">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3360129.html">พนักงานดูแลความปลอดภัย, พนักงานรักษาความปลอดภัย(ยาม)</a></h3><p>ไทยไพศาลสลักภัณฑ์ จำกัด, กรุงเทพมหานคร, 600 บาท/วัน, รับผู้สูงอายุ ไม่ระบุช่วงอายุ, ประจำ, รับ 1 คน, ปิดรับ 3 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3360129">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3359175.html">บาริสต้า</a></h3><p>บริษัท แฮปปี้ เนสท์ สเปซ จำกัด, กรุงเทพมหานคร ภูเก็ต นนทบุรี, 50 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 2 คน, ปิดรับ 1 ก.พ. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3359175">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3358670.html">พนักงานประจำสาขา</a></h3><p>บริษัท แมคไทย จำกัด(ร้านแมคโดนัลท์ สาขามีโชคพลาซ่า), เชียงใหม่, 380 บาท/วัน, อายุ 60-65 ปี, ประจำ, รับ 5 คน, ปิดรับ 31 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358670">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3358475.html">Sales (เซลล์)</a></h3><p>บริษัท ชื่นชมทวีรัตน์ จำกัด, อุตรดิตถ์, 15,000 บาท/เดือน, อายุ 60-70 ปี, ประจำ, รับ 3 คน, ปิดรับ 28 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358475">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3358476.html">พนักงานจัดส่งสินค้า+ยกสินค้า</a></h3><p>บริษัท ชื่นชมทวีรัตน์ จำกัด, อุตรดิตถ์, 12,000 บาท/เดือน, อายุ 60-70 ปี, ประจำ, รับ 3 คน, ปิดรับ 28 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358476">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3358499.html">คนสวน</a></h3><p>บริษัท เอส วี โพลิเมอร์ จำกัด, อุตรดิตถ์, 347 บาท/วัน, อายุ 60-70 ปี, ประจำ, รับ 1 คน, ปิดรับ 28 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358499">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3358373.html">Assistant Data Analyst</a></h3><p>บริษัท ดาต้าโปร บิวสิเนส จำกัด, กรุงเทพมหานคร, 17,474 บาท/เดือน, ประกาศระบุว่าไม่จำกัดอายุ, ประจำ, รับ 1 คน, ปิดรับ 27 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358373">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/partner-5c278d5981.html">รับสมัครเซลล์อสังหาริมทรัพย์</a></h3><p>บริษัท ซ่างเหอ จำกัด, กรุงเทพมหานคร, ค่าจ้างตามตกลง, ประกาศระบุว่าไม่จำกัดอายุ, ประจำ, รับ 2 คน</p><p>อ้างอิง: <a href="https://www.jobbkk.com/jobs/detailurgent/245754/1384717">ประกาศต้นฉบับ JobBKK</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3357725.html">หัวหน้าแผนก QA/QC</a></h3><p>บริษัท สหฟาร์ม จำกัด ลพบุรี, ลพบุรี, 15,000 บาท/เดือน, ประกาศระบุว่าไม่จำกัดอายุ, ประจำ, รับ 2 คน, ปิดรับ 24 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3357725">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3357118.html">พนักงานบริการ(ผู้สูงอายุ)</a></h3><p>บริษัท เมเจอร์ ซีนีเพล็กซ์ กรุ้ป จำกัด (มหาชน), กรุงเทพมหานคร, 45 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 12 คน, ปิดรับ 20 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3357118">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356513.html">Service Staff - พนักงานบริการในร้านอาหาร</a></h3><p>บริษัท แบล็คแคนยอน (ประเทศไทย) จำกัด (สนง.ใหญ่), กรุงเทพมหานคร, 400 บาท/วัน, อายุ 60-80 ปี, พาร์ทไทม์, รับ 15 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356513">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356520.html">พนักงานบริการลูกค้าต่างชาติ</a></h3><p>บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่), กรุงเทพมหานคร, 45 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 10 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356520">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356530.html">พ่อครัว/แม่ครัว</a></h3><p>บริษัท แบล็คแคนยอน (ประเทศไทย) จำกัด (สนง.ใหญ่), กรุงเทพมหานคร, 400 บาท/วัน, อายุ 60-70 ปี, พาร์ทไทม์, รับ 15 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356530">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356587.html">พนักงานชงกาแฟ (บาริสต้า)</a></h3><p>บริษัท บิซิเนส เซอร์วิสเซส อัลไลแอนซ์ จำกัด, กรุงเทพมหานคร, 10,000 บาท/เดือน, อายุ 60-65 ปี, ชั่วคราว, รับ 30 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356587">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356601.html">พนักงานทั่วไป (ผู้สูงอายุ)</a></h3><p>บริษัท ซีพีแอ๊กซ์ตร้า จำกัด (มหาชน), กรุงเทพมหานคร, 50 บาท/ชั่วโมง, อายุ 60-65 ปี, ชั่วคราว, รับ 100 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356601">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356626.html">พนักงานประจำร้าน</a></h3><p>บริษัท แมคไทย จำกัด (สำนักงานใหญ่), กรุงเทพมหานคร ภูเก็ต ชลบุรี, 12,000 บาท/เดือน, อายุ 60-65 ปี, ประจำ, รับ 50 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356626">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356629.html">พนักงานดูแลพื้นที่ขาย</a></h3><p>บริษัท ซีพี ออลล์ จำกัด (มหาชน) (สนญ.), กรุงเทพมหานคร, 420 บาท/วัน, อายุ 60-65 ปี, ประจำ, รับ 200 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356629">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356634.html">พนักงานดูแลลานจอดรถ</a></h3><p>บริษัท ซีพี ออลล์ จำกัด (มหาชน) (สนญ.), กรุงเทพมหานคร, 420 บาท/วัน, อายุ 60-65 ปี, ประจำ, รับ 100 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356634">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356664.html">พนักงานบริการโรงภาพยนต์</a></h3><p>บริษัท เมเจอร์ ซีนีเพล็กซ์ กรุ้ป จำกัด (มหาชน), กรุงเทพมหานคร, 12,000 บาท/เดือน, อายุ 60-65 ปี, ประจำ, รับ 10 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356664">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356727.html">พนักงานขาย</a></h3><p>บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน), กรุงเทพมหานคร, 15,000 บาท/เดือน, อายุ 60-65 ปี, ประจำ, รับ 20 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356727">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356729.html">พนักงานบริการ พนักงานรับรถ</a></h3><p>บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน), กรุงเทพมหานคร, 15,000 บาท/เดือน, อายุ 60-65 ปี, ประจำ, รับ 20 คน, ปิดรับ 19 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356729">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356477.html">Customer Service</a></h3><p>บริษัท ทรู ทัช จำกัด, กรุงเทพมหานคร, 50 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 3 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356477">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356478.html">พนักงานบริการ Part-Time</a></h3><p>บริษัท แฮปปี้ เนสท์ สเปซ จำกัด, กรุงเทพมหานคร, 378 บาท/วัน, อายุ 60-65 ปี, ชั่วคราว, รับ 1 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356478">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356481.html">พนักงานแผนกอาหารสด</a></h3><p>บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่), กรุงเทพมหานคร, 45 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 10 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356481">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356482.html">บาริสต้า</a></h3><p>บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน), กรุงเทพมหานคร, 400 บาท/วัน, อายุ 60-65 ปี, ประจำ, รับ 10 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356482">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356483.html">พนักงานแผนกจัดเรียงสินค้า</a></h3><p>บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่), กรุงเทพมหานคร, 45 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 10 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356483">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356437.html">พนักงานจัดเรียง</a></h3><p>บริษัท อินเด็กช์ ลิฟวิ่งมอลล์ จำกัด (สนญ.), กรุงเทพมหานคร, 400 บาท/วัน, อายุ 60-80 ปี, ประจำ, รับ 19 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356437">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356468.html">พนักงานบริการ</a></h3><p>บริษัท แฮปปี้ เนสท์ สเปซ จำกัด, กรุงเทพมหานคร, 378 บาท/วัน, อายุ 60-65 ปี, ชั่วคราว, รับ 1 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356468">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356469.html">พนักงานขาย</a></h3><p>บริษัท สห ลอว์สัน จำกัด, กรุงเทพมหานคร, 400 บาท/วัน, อายุ 60-65 ปี, ประจำ, รับ 65 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356469">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356470.html">พนักงานบริการ</a></h3><p>บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่), กรุงเทพมหานคร, 45 บาท/ชั่วโมง, อายุ 60-65 ปี, ประจำ, รับ 10 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356470">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3356480.html">บาริสต้า</a></h3><p>บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน), กรุงเทพมหานคร, 400 บาท/วัน, ประกาศระบุว่าไม่จำกัดอายุ, ประจำ, รับ 10 คน, ปิดรับ 18 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356480">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3355374.html">แรงงานทั่วไป</a></h3><p>บริษัท ไทยอุตสาหกรรมน้ำตาล จำกัด สาขาบึงสามพัน, เพชรบูรณ์, 349 บาท/วัน, อายุ 60-70 ปี, ประจำ, รับ 3 คน, ปิดรับ 17 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3355374">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3355686.html">เจ้าหน้าที่คนพิการ</a></h3><p>โรงพยาบาลป่าโมก, อ่างทอง, 10,000 บาท/เดือน, อายุ 20-60 ปี, ชั่วคราว, รับ 1 คน, ปิดรับ 17 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3355686">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3353760.html">พนักงานบริการลูกค้า</a></h3><p>บริษัท แมคไทย จำกัด (สำนักงานใหญ่), กรุงเทพมหานคร, 13,000 บาท/เดือน, อายุ 60-65 ปี, ประจำ, รับ 10 คน, ปิดรับ 6 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3353760">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/partner-3cf4dfeb49.html">พนักงานขาย (ประจำสาขาเกตเวย์ เอกมัย BTS เอกมัย) รายได้ไม่ต่ำกว่า 25,000++</a></h3><p>บริษัท แอ็บโซลูท พีเลทส์ จำกัด, กรุงเทพมหานคร, 18,000-30,000 บาท/เดือน, ประกาศระบุว่าไม่จำกัดอายุ, ประจำ, รับ 2 คน</p><p>อ้างอิง: <a href="https://www.jobbkk.com/jobs/detailurgent/41142/1389562">ประกาศต้นฉบับ JobBKK</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3352703.html">แม่บ้าน (สำนักงาน)</a></h3><p>บริษัท รักษาความปลอดภัย ซีบีเอ็ม แฟซิลิตี้ส์ แมนเนจเม้นท์ (ไทยแลนด์) จำกัด, กรุงเทพมหานคร, 400 บาท/วัน, อายุ 60 ปี, ประจำ, รับ 10 คน, ปิดรับ 29 ธ.ค. 2569</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3352703">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/partner-85e433c8c9.html">ขับรถ รับ-ส่งรถ สาขาสนามบินเชียงใหม่ (โครงการเกษียณสำราญ มีงานทำ)</a></h3><p>บริษัท ไทยเร้นท์อะคาร์ คอร์ปอเรชั่น จำกัด, เชียงใหม่, 12,000-17,000 บาท/เดือน, รับผู้สูงอายุ ไม่ระบุช่วงอายุ, ชั่วคราว, รับ 1 คน</p><p>อ้างอิง: <a href="https://www.jobbkk.com/jobs/detail/22123/1389470">ประกาศต้นฉบับ JobBKK</a></p></li>
+<li class="job"><h3><a href="jobs/partner-c35e02f1ac.html">พนักงานขาย (ประจำสาขาสีลม คอนเน็ค BTS ช่องนนทรี) รายได้ไม่ต่ำกว่า 25,000++</a></h3><p>บริษัท แอ็บโซลูท พีเลทส์ จำกัด, กรุงเทพมหานคร, 18,000-30,000 บาท/เดือน, ประกาศระบุว่าไม่จำกัดอายุ, ประจำ, รับ 1 คน</p><p>อ้างอิง: <a href="https://www.jobbkk.com/jobs/detailurgent/41142/1389561">ประกาศต้นฉบับ JobBKK</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3347125.html">พนักงานเรียงสินค้า(ผู้สูงอายุ)</a></h3><p>บริษัท ชอยส์ มินิ สโตร์ จำกัด (7-11 สำนักงานใหญ่), เชียงใหม่, 50 บาท/ชั่วโมง, อายุ 60-75 ปี, ประจำ, รับ 16 คน, ปิดรับ 14 ม.ค. 2570</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3347125">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3344787.html">Telesales (พนักงานขาย)</a></h3><p>ธนาคารกรุงศรีอยุธยา จำกัด มหาชน, กรุงเทพมหานคร ขอนแก่น เชียงใหม่, 15,000 บาท/เดือน, อายุ 60-70 ปี, ชั่วคราว, รับ 50 คน, ปิดรับ 28 ธ.ค. 2569</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3344787">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li>
+<li class="job"><h3><a href="jobs/doe-3344789.html">direct sale (พนักงานขาย)</a></h3><p>ธนาคารกรุงศรีอยุธยา จำกัด มหาชน, กรุงเทพมหานคร ขอนแก่น เชียงใหม่, 15,000 บาท/เดือน, อายุ 60-70 ปี, ชั่วคราว, รับ 50 คน, ปิดรับ 28 ธ.ค. 2569</p><p>อ้างอิง: <a href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3344789">ประกาศต้นฉบับ ไทยมีงานทำ</a></p></li><!--jobs:end--></ul>
       <button class="btn" id="more" type="button">ดูงานเพิ่ม</button>
       <div class="empty" id="empty" hidden><p>ไม่มีงานที่ตรงกับตัวกรองนี้ ลองเลือกจังหวัดใกล้เคียง หรือลดรายได้ขั้นต่ำ</p><button class="btn" type="reset" form="form">ล้างตัวกรองทั้งหมด</button></div>
     </div>
     </div>
   </section>
+  <section class="map wrap" id="map" aria-labelledby="map-label" hidden>
+    <svg id="dots" viewBox="0 0 330 600" role="group" aria-label="แผนที่จำนวนงานแต่ละจังหวัด"><path d="M47 508L46 511L42 513L41 507L43 499L43 497L44 500L48 501ZM113 11L113 14L120 9L128 17L129 20L123 34L124 38L128 42L132 44L137 43L145 40L155 42L154 51L158 65L153 79L148 86L152 93L152 98L143 121L145 122L151 125L153 124L163 115L173 108L177 103L183 101L189 96L207 105L211 111L216 106L226 103L230 95L234 93L234 89L235 88L243 87L254 91L261 91L279 116L291 126L294 132L291 149L291 158L294 165L299 170L303 178L317 185L316 186L316 191L326 198L325 204L321 210L320 214L322 227L319 243L308 251L304 255L301 254L300 249L293 247L262 250L247 247L232 251L225 254L220 259L213 270L206 278L206 281L198 282L198 292L203 303L205 317L214 327L213 334L214 340L221 356L216 348L215 344L208 336L206 340L199 334L195 328L194 331L187 323L179 318L175 316L164 319L150 317L145 319L143 318L141 315L145 287L131 281L129 283L117 285L109 290L108 294L112 302L107 316L108 337L102 347L100 354L94 365L88 388L80 401L79 408L76 411L77 417L76 435L81 447L79 453L85 455L97 451L102 452L104 459L108 480L114 486L114 484L117 487L119 493L126 526L129 535L125 533L123 522L119 522L120 515L118 513L114 515L114 520L124 536L131 537L147 550L158 548L166 549L178 565L189 574L187 580L183 585L180 591L173 593L168 588L157 592L154 597L151 599L146 593L150 586L149 574L142 574L137 566L132 566L121 562L118 557L115 557L113 566L103 554L96 549L97 540L91 535L93 530L86 531L83 529L80 519L77 515L72 515L71 508L61 502L58 494L53 490L50 491L47 497L45 497L43 495L40 487L40 473L43 465L45 452L60 410L60 398L77 380L93 353L87 336L85 322L78 314L74 303L74 300L76 295L75 275L67 262L53 250L40 231L39 225L38 216L48 210L52 209L54 182L62 177L65 170L63 167L57 172L56 171L49 155L48 145L20 112L21 107L17 92L12 92L10 90L7 83L12 84L21 80L20 67L23 59L24 46L31 38L31 34L35 34L40 36L45 36L66 33L72 20L83 21L88 18L87 9L97 11L104 7ZM111 441L110 446L107 447L105 445L106 441Z"/></svg>
+    <div><h2 id="map-label">งานอยู่ที่ไหนบ้าง</h2><p>ตัวเลขคือจำนวนประกาศ แตะเพื่อดูงานในจังหวัดนั้น</p></div>
+  </section>
+  <img class="hills" src="images/hills.webp" width="1600" height="800" loading="lazy" alt="แนวเขาเขียวยามเย็นในภาคใต้ของไทย">
   <section class="care" id="care">
     <div class="wrap">
       <div>
@@ -201,6 +175,7 @@ footer.wrap { padding-block: 40px; color: var(--muted); font-size: 1rem; }
           <li>โทรถามนายจ้างก่อนเดินทาง งานอาจเต็มแล้ว หรือเงื่อนไขอาจเปลี่ยน</li>
           <li>ไม่สะดวกใช้เว็บ โทร <a href="tel:1506">1506</a> กด 2 กรมการจัดหางาน</li>
         </ul>
+        <div class="btns"><a class="btn" href="prepare.html">คำถามที่ควรถามและทำประวัติย่อ</a><a class="btn" href="rights.html">สิทธิของคนทำงานวัย 60+</a></div>
       </div>
       <div>
         <h2>หาต่อที่เว็บอื่น</h2>
@@ -214,99 +189,121 @@ footer.wrap { padding-block: 40px; color: var(--muted); font-size: 1rem; }
       </div>
     </div>
   </section>
+  <section class="wrap" id="programs">
+    <h2>โครงการที่รับคนอายุ 60 ปีขึ้นไปโดยเฉพาะ</h2>
+    <ul class="programs">
+      <li><h3>ผู้ใหญ่ใจดี เซเว่น อีเลฟเว่น</h3><p>อายุ 60-75 ปี ดูแลพื้นที่ขายหรือลานจอดรถ 400 บาทต่อวัน ประกาศเมื่อ มิ.ย. 2569 สอบถามที่สาขาใกล้บ้าน</p><a target="_blank" rel="noopener" href="https://www.thebangkokinsight.com/news/politics-general/general/1664220/">อ้างอิง: The Bangkok Insight</a></li>
+      <li><h3>60 ยังแจ๋ว แม็คโครและโลตัส</h3><p>อายุ 60 ปีขึ้นไป จัดเรียงสินค้าและบริการลูกค้า สอบถามที่สาขาใกล้บ้าน</p><a target="_blank" rel="noopener" href="https://sustainability.cpaxtra.com/th/projects/37/%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3-60-%E0%B8%A2%E0%B8%B1%E0%B8%87%E0%B9%81%E0%B8%88%E0%B9%8B%E0%B8%A7">อ้างอิง: ซีพี แอ็กซ์ตร้า</a></li>
+      <li><h3>Happy Job งานใหม่ วัยเกษียณ</h3><p>เว็บจับคู่งานสำหรับผู้สูงอายุ ค้นหางานใกล้บ้านด้วยรหัสไปรษณีย์ ต้องลงทะเบียน</p><a target="_blank" rel="noopener" href="https://younghappyplus.com/article/6805cba4acc81e412105e64d">อ้างอิง: YoungHappy</a></li>
+    </ul>
+    <!--links:start--><h3>งานผู้สูงอายุแยกตามจังหวัด</h3><ul class="lists"><li><a href="province/%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3.html">กรุงเทพมหานคร (43)</a></li><li><a href="province/%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88.html">เชียงใหม่ (7)</a></li><li><a href="province/%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5.html">ชลบุรี (4)</a></li><li><a href="province/%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B9%E0%B8%A3%E0%B8%93%E0%B9%8C.html">เพชรบูรณ์ (4)</a></li><li><a href="province/%E0%B8%82%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%99.html">ขอนแก่น (4)</a></li><li><a href="province/%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%97%E0%B8%A3%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1.html">สมุทรสงคราม (3)</a></li><li><a href="province/%E0%B8%A0%E0%B8%B9%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%95.html">ภูเก็ต (3)</a></li><li><a href="province/%E0%B8%AD%E0%B8%B8%E0%B8%95%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%95%E0%B8%96%E0%B9%8C.html">อุตรดิตถ์ (3)</a></li></ul><h3>แยกตามประเภทงาน</h3><ul class="lists"><li><a href="work/sell.html">งานขายและจัดเรียงสินค้า (21)</a></li><li><a href="work/craft.html">งานโรงงาน ช่าง คนสวน (20)</a></li><li><a href="work/drive.html">งานขับรถ แม่บ้าน รปภ. (10)</a></li><li><a href="work/service.html">งานบริการลูกค้า (9)</a></li><li><a href="work/food.html">งานอาหารและเครื่องดื่ม (8)</a></li><li><a href="work/store.html">งานคลังสินค้า (3)</a></li></ul><details><summary>นายจ้างที่มีประกาศรับวัย 60+ มากกว่า 1 งาน</summary><ul class="lists"><li><a href="employer/154eccc1.html">บริษัท ซีพี แอ็กซ์ตร้า จำกัด (มหาชน) (โลตัส ) (5)</a></li><li><a href="employer/56e185e6.html">บริษัท บิ๊กซี ซูเปอร์เซ็นเตอร์ จำกัด (มหาชน) (สำนักงานใหญ่) (4)</a></li><li><a href="employer/573a8a4c.html">บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน) (3)</a></li><li><a href="employer/587fd54a.html">ธนาคารกรุงศรีอยุธยา จำกัด มหาชน (3)</a></li><li><a href="employer/7a214e6f.html">บริษัท แฮปปี้ เนสท์ สเปซ จำกัด (3)</a></li><li><a href="employer/7aa1c0c0.html">บริษัท ซี.เจ. เอ็กซ์เพรส กรุ๊ป จำกัด (2)</a></li><li><a href="employer/d7f39e8c.html">บริษัท โกลเด้นไลน์ บิสซิเนส จำกัด(เพชรบูรณ์) (2)</a></li><li><a href="employer/a95140ea.html">บริษัท ไทยเร้นท์อะคาร์ คอร์ปอเรชั่น จำกัด (2)</a></li><li><a href="employer/5b807275.html">บริษัท ชื่นชมทวีรัตน์ จำกัด (2)</a></li><li><a href="employer/2d76fa37.html">บริษัท เมเจอร์ ซีนีเพล็กซ์ กรุ้ป จำกัด (มหาชน) (2)</a></li><li><a href="employer/c29e30f3.html">บริษัท แบล็คแคนยอน (ประเทศไทย) จำกัด (สนง.ใหญ่) (2)</a></li><li><a href="employer/a000b48b.html">บริษัท แมคไทย จำกัด (สำนักงานใหญ่) (2)</a></li><li><a href="employer/f25aa078.html">บริษัท ซีพี ออลล์ จำกัด (มหาชน) (สนญ.) (2)</a></li><li><a href="employer/eac7d55e.html">บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน) (2)</a></li><li><a href="employer/adb26dd8.html">บริษัท แอ็บโซลูท พีเลทส์ จำกัด (2)</a></li></ul></details><!--links:end-->
+  </section>
+  <section class="faq wrap" id="faq">
+    <h2>คำถามที่พบบ่อย</h2>
+    <div><!--faq:start--><details><summary>อายุ 60 ปีขึ้นไป ทำงานอะไรได้บ้าง</summary><p>ข้อมูลวันที่ 25 ธ.ค. 2569 มี 78 ประกาศที่รับคนอายุ 60 ปีขึ้นไป เปิดรับรวม 1,240 คน กลุ่มงานที่พบมากที่สุดคือ การขาย/การตลาด (21 งาน), โรงงาน/ผลิต/ควบคุมคุณภาพ (17 งาน), ส่งเอกสาร-ผลิตภัณฑ์/ขับรถ/แม่บ้าน/รปภ. (10 งาน), อาหารและเครื่องดื่ม (8 งาน), บริการลูกค้า (8 งาน)</p></details><details><summary>จังหวัดไหนมีงานผู้สูงอายุมากที่สุด</summary><p>จังหวัดที่มีประกาศมากที่สุดคือ กรุงเทพมหานคร (43 งาน), เชียงใหม่ (7 งาน), ชลบุรี (4 งาน), เพชรบูรณ์ (4 งาน), ขอนแก่น (4 งาน) บริษัทใหญ่บางแห่งลงประกาศที่กรุงเทพฯ แต่รับหลายสาขา จึงควรโทรถามสาขาใกล้บ้าน</p></details><details><summary>งานผู้สูงอายุได้ค่าจ้างเท่าไร</summary><p>ค่าจ้างเริ่มต้นในประกาศ: งานรายชั่วโมงค่ากลาง 50 บาท (ต่ำสุด 45 สูงสุด 50 จาก 12 งาน), งานรายวันค่ากลาง 378 บาท (ต่ำสุด 320 สูงสุด 600 จาก 31 งาน), งานรายเดือนค่ากลาง 12,000 บาท (ต่ำสุด 9,000 สูงสุด 30,000 จาก 34 งาน)</p></details><details><summary>สมัครงานอย่างไร เสียค่าใช้จ่ายไหม</summary><p>กดปุ่ม &quot;ดูประกาศต้นฉบับและสมัคร&quot; ในงานที่สนใจ แล้วติดต่อนายจ้างตามประกาศ การหางานผ่านกรมการจัดหางานไม่มีค่าใช้จ่าย ถ้ามีคนขอเงินค่าสมัคร อย่าโอน และแจ้งสายด่วน 1694</p></details><details><summary>ข้อมูลงานมาจากไหน</summary><p>มาจากเว็บไทยมีงานทำ ของกรมการจัดหางาน และเว็บพันธมิตร เช่น JobBKK ทุกงานมีลิงก์ไปยังประกาศต้นฉบับ เว็บนี้ไม่ใช่เว็บของหน่วยงานรัฐ</p></details><!--faq:end--></div>
+  </section>
 </main>
-<footer class="wrap"><p>ข้อมูลจาก <a target="_blank" rel="noopener" href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job">ไทยมีงานทำ กรมการจัดหางาน</a> และเว็บพันธมิตร หน้านี้ไม่ใช่เว็บของหน่วยงานรัฐ</p></footer>
+<dialog id="helper" aria-labelledby="helper-label">
+  <h2 id="helper-label">ตอบ 3 ข้อ แล้วดูงานที่เหมาะ</h2>
+  <form method="dialog" id="helper-form">
+    <div class="field"><label for="h-age">1. คุณอายุเท่าไร</label><input id="h-age" type="number" inputmode="numeric" min="50" max="99"></div>
+    <div class="field"><label for="h-place">2. อยู่จังหวัดไหน</label><select id="h-place"></select></div>
+    <div class="field"><label for="h-kind">3. อยากทำงานแบบไหน</label><select id="h-kind"><option value="">แบบไหนก็ได้</option></select></div>
+    <div class="btns"><button class="btn main" value="ok">ดูงานที่เหมาะกับฉัน</button><button class="btn" value="" formnovalidate>ปิด</button></div>
+  </form>
+</dialog>
+<footer class="wrap"><p>ข้อมูลจาก <a target="_blank" rel="noopener" href="https://xn--72c5abh2bf8icw0m9d.doe.go.th/job">ไทยมีงานทำ กรมการจัดหางาน</a> และเว็บพันธมิตร หน้านี้ไม่ใช่เว็บของหน่วยงานรัฐ</p><p>บุคคลในภาพไม่เกี่ยวข้องกับประกาศงาน</p><details><summary>เครดิตภาพจาก Unsplash</summary><p><a target="_blank" rel="noopener" href="https://unsplash.com/photos/OR-pz0IJ0tQ">Leo_Visions</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/I1Plc-FAAnQ">Jixiao Huang</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/t2ZcIzrYJt4">Norbert Braun</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/KpLnD7jpKiI">Pisit Heng</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/GYFaXJ5rduM">Kiriakos Haritakis</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/KTDCHTINqwg">AJ</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/GXprFlOi3jE">Shawn Augustine</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/AlEpTEZnJEI">Joanna Wojcicka</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/NkfYAGtgKfU">Robin Noguier</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/rKEsuVWe0rQ">Steven Su</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/y0VhSKMocC0">YiChuan Li</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/pri_qdvCxTc">Eduardo Barrios</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/KaRTc3tVrl0">Paul Macdonald</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/7IHEUKbxly0">Johanna Schweinester</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/s091kjGgppA">Amistad Cristiana</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/VFGrtfjmuJ8">Eduard Galitskiy</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/wWMOT_K0FPE">Kyle Petzer</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/dBvSYRqhoYA">Deedee Geli</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/RKuPm0QuP48">Debbie Molle</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/9o2C9Rl4ZnY">Leo_Visions</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/Gm5CQq-KPNo">Ananya Bilimale</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/NemuI5xF1_E">Melanie Alvarado</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/evnsYyI7TX4">ling hua</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/tk3PTZSO-JE">Clyde He</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/XvClDRU-3bc">Kelvin Zyteng</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/8qjvyxHxcmw">Mlook 124</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/L-je2Fk6Nrk">Maksym Pozniak-Haraburda</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/NYFUVvKYAdI">Erik Witsoe</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/OhZXpWeyjVM">Jason Hu</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/t800tFf-tZA">Arum Visuals</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/bJYtjUoqkVE">Vitaly Gariev</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/l8rnL-SHLuo">Matthew Stephenson</a>, <a target="_blank" rel="noopener" href="https://unsplash.com/photos/cAMl093aYeE">Taha Al-Hayali</a></p></details></footer>
 
 <script src="data/jobs.js"></script>
+<script src="site.js"></script>
 <script>
-const $ = id => document.getElementById(id);
-const ICON = {
-  place: 'M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z',
-  time: 'M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z',
-  person: 'M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z',
-  work: 'M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z',
-  school: 'M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z',
-  store: 'M20 4H4v2h16V4zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6h1zm-9 4H6v-4h6v4z',
-  cup: 'M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.9 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z',
-  truck: 'M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z',
-  chat: 'M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z',
-  tool: 'M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z',
-  box: 'M20 2H4c-1 0-2 .9-2 2v3.01c0 .72.43 1.34 1 1.69V20c0 1.1 1.1 2 2 2h14c.9 0 2-.9 2-2V8.7c.57-.35 1-.97 1-1.69V4c0-1.1-1-2-2-2zm-5 12H9v-2h6v2zm5-7H4V4l16-.02V7z',
-  grid: 'M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z',
-};
-// Short names for the Department of Employment's job functions; anything not listed falls under "อื่น ๆ".
-const KINDS = [
-  [/^การขาย/, 'ขายและจัดเรียงสินค้า', 'store'], [/^บริการลูกค้า|^ท่องเที่ยว/, 'บริการลูกค้า', 'chat'],
-  [/^อาหาร/, 'อาหารและเครื่องดื่ม', 'cup'], [/^ส่งเอกสาร/, 'ขับรถ แม่บ้าน รปภ.', 'truck'],
-  [/^โรงงาน|^ช่าง|^วิศวกร|^เกษตร/, 'โรงงาน ช่าง คนสวน', 'tool'], [/^จัดซื้อ/, 'คลังสินค้า', 'box'],
-  [/^ธุรการ|^บัญชี|^บุคคล|^เลขา|^ผู้บริหาร|^ประชาสัมพันธ์|^คอมพิวเตอร์|^กฎหมาย/, 'งานสำนักงาน', 'work'], [/./, 'อื่น ๆ', 'grid']];
+// Job kinds are set by collect.py; the second value is the photo.
+const KINDS = [['ขายและจัดเรียงสินค้า', 'sell'], ['บริการลูกค้า', 'service'], ['อาหารและเครื่องดื่ม', 'food'], ['ขับรถ แม่บ้าน รปภ.', 'drive'],
+  ['โรงงาน ช่าง คนสวน', 'craft'], ['คลังสินค้า', 'store'], ['งานสำนักงาน', 'office'], ['อื่น ๆ', 'other']];
 const EDUCATION = [[/^ต่ำกว่าประถม/, 0], [/^ป\.4/, 1], [/^(ม\.3|ต่ำกว่า ม\.6)/, 2], [/^ม\.6/, 3], [/^ปวช/, 4], [/^(ปวส|อนุปริญญา)/, 5], [/^ป\.ตรี/, 7], [/^ป\.(โท|เอก)/, 8]];
+
+// Centre of each province on a 330 x 600 map: x = (longitude - 97.2) * 38.6, y = (20.6 - latitude) * 40.
+const PLACES = {"แม่ฮ่องสอน":[32,74],"ชุมพร":[72,409],"นครศรีธรรมราช":[100,489],"ภูเก็ต":[44,505],"พังงา":[47,477],"ระนอง":[59,424],"สุราษฎร์ธานี":[72,463],"กระบี่":[70,498],"พัทลุง":[109,523],"สตูล":[107,550],"สงขลา":[131,552],"ตรัง":[93,523],"ยะลา":[155,577],"เชียงราย":[103,30],"เชียงใหม่":[59,72],"ลำปาง":[90,90],"ลำพูน":[68,98],"น่าน":[140,70],"พะเยา":[115,55],"แพร่":[111,96],"พิษณุโลก":[129,145],"สุโขทัย":[96,134],"อุตรดิตถ์":[128,114],"กาญจนบุรี":[71,241],"กำแพงเพชร":[89,171],"พิจิตร":[122,175],"เพชรบูรณ์":[152,173],"สุพรรณบุรี":[104,240],"ตาก":[62,156],"อุทัยธานี":[87,210],"อ่างทอง":[122,239],"ชัยนาท":[109,219],"ลพบุรี":[143,221],"นครนายก":[153,255],"ปราจีนบุรี":[171,261],"นครสวรรค์":[113,196],"พระนครศรีอยุธยา":[128,250],"ปทุมธานี":[134,262],"สิงห์บุรี":[122,227],"สระบุรี":[144,241],"กรุงเทพมหานคร":[132,273],"นนทบุรี":[123,267],"นครปฐม":[112,267],"เพชรบุรี":[93,307],"ประจวบคีรีขันธ์":[94,347],"ราชบุรี":[92,283],"สมุทรปราการ":[135,280],"สมุทรสาคร":[116,281],"สมุทรสงคราม":[106,288],"ศรีสะเกษ":[277,230],"อุบลราชธานี":[306,217],"อำนาจเจริญ":[292,189],"ยโสธร":[276,188],"ชลบุรี":[155,296],"ฉะเชิงเทรา":[164,280],"จันทบุรี":[190,309],"สระแก้ว":[197,273],"ระยอง":[163,310],"ตราด":[206,330],"บุรีรัมย์":[223,231],"ชัยภูมิ":[178,184],"ขอนแก่น":[208,168],"กาฬสินธุ์":[248,159],"มหาสารคาม":[231,184],"นครราชสีมา":[190,226],"ร้อยเอ็ด":[256,187],"สุรินทร์":[250,229],"เลย":[171,128],"หนองคาย":[218,106],"สกลนคร":[256,128],"อุดรธานี":[218,127],"หนองบัวลำภู":[197,137],"นครพนม":[279,129],"มุกดาหาร":[283,162],"นราธิวาส":[175,577],"ปัตตานี":[160,555],"บึงกาฬ":[252,98]};
+const distance = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);  // good for ordering only: provinces are wide
+const nearest = xy => Object.keys(PLACES).sort((a, b) => distance(PLACES[a], xy) - distance(PLACES[b], xy));
 
 const baht = n => n.toLocaleString('th-TH');
 const date = d => new Date(d).toLocaleDateString('th-TH', { day: 'numeric', month: 'short', year: 'numeric' });
-const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+const day = n => new Date(Date.now() + 7 * 3600e3 + n * 864e5).toISOString().slice(0, 10);  // Thai date, n days from now
+const today = day(0);
 
-function el(tag, attrs = {}, ...children) {
-  const n = Object.assign(document.createElement(tag), attrs);
-  n.append(...children.filter(Boolean));
-  return n;
-}
-function icon(name) {
-  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-  s.setAttribute('viewBox', '0 0 24 24'); s.setAttribute('aria-hidden', 'true');
-  p.setAttribute('d', ICON[name]); s.append(p);
-  return s;
-}
 
 const DATA = window.JOB_DATA || { jobs: [] };
 const jobs = DATA.jobs.filter(j => !j.expires || j.expires >= today).map(j => ({
   ...j,
-  kind: KINDS.find(k => k[0].test(j.function))[1],
   education_rank: (EDUCATION.find(e => e[0].test(j.education)) || [0, 0])[1],
   // Head offices post one ad for many branches; 10 or more openings in Bangkok is the best hint we have.
   branches: j.openings >= 10 && j.provinces.includes('กรุงเทพมหานคร'),
   words: [j.title, j.employer, j.district, j.function, j.description, ...j.provinces].join(' ').toLowerCase(),
 }));
 
+// Middle starting pay per pay unit, shown only where enough ads make it fair.
+const MIDDLE = {};
+for (const unit of ['ชั่วโมง', 'วัน', 'เดือน']) {
+  const p = jobs.filter(j => j.payUnit === unit && j.payMin).map(j => j.payMin).sort((a, b) => a - b);
+  if (p.length >= 10) MIDDLE[unit] = { pay: p[p.length >> 1], count: p.length };
+}
+function compare(j) {
+  const m = j.payMin && MIDDLE[j.payUnit];
+  if (!m) return '';
+  const word = j.payMin > m.pay * 1.05 ? 'สูงกว่า' : j.payMin < m.pay * 0.95 ? 'ต่ำกว่า' : 'ใกล้เคียง';
+  return `ค่าจ้าง: ${word}ค่ากลางของงานราย${j.payUnit}ในเว็บนี้ (${baht(m.pay)} บาท จาก ${m.count} งาน)`;
+}
+
 function card(j) {
-  const age = j.ageMin == null ? 'รับผู้เกษียณ ไม่ระบุช่วงอายุ' : j.ageMax > j.ageMin ? `อายุ ${j.ageMin}-${j.ageMax} ปี` : `อายุ ${j.ageMin} ปี`;
+  const age = j.ageMin == null ? j.ageNote : j.ageMax > j.ageMin ? `อายุ ${j.ageMin}-${j.ageMax} ปี` : j.ageMax ? `อายุ ${j.ageMin} ปี` : `อายุ ${j.ageMin} ปีขึ้นไป`;
   const place = j.provinces.length > 3 ? `${j.provinces.slice(0, 3).join(', ')} และอีก ${j.provinces.length - 3} จังหวัด`
     : j.provinces.length === 1 && j.district ? `${j.district}, ${j.provinces[0]}` : j.provinces.join(', ') || 'ไม่ระบุสถานที่';
   const fact = (i, t) => t && el('li', {}, icon(i), el('span', {}, t));
   const pay = j.payMin ? `${baht(j.payMin)}${j.payMax ? '-' + baht(j.payMax) : ''} บาท/${j.payUnit}` : 'ค่าจ้างตามตกลง';
+  const link = { href: /^https:/.test(j.url) ? j.url : '#', target: '_blank', rel: 'noopener' };
   const notes = [
     j.branches && 'บริษัทนี้รับหลายคน อาจมีงานที่สาขาใกล้บ้านคุณ โทรถามได้',
     j.payUnitCorrected && `ในประกาศระบุหน่วยค่าจ้างไม่ตรงกับจำนวนเงิน เราแสดงเป็นราย${j.payUnit} โปรดถามนายจ้าง`,
     j.forDisabled && 'ประกาศนี้รับสมัครผู้พิการ'].filter(Boolean);
-  const extra = [j.provinces.length > 3 && 'จังหวัด: ' + j.provinces.join(', '), j.description, j.welfare && 'สวัสดิการ: ' + j.welfare].filter(Boolean);
+  const left = j.expires && Math.round((new Date(j.expires) - new Date(today)) / 864e5);
+  const tags = [j.expires && left <= 7 && [left ? `ปิดรับในอีก ${left} วัน` : 'ปิดรับวันนี้', 'tag soon'], j.posted >= day(-3) && ['ใหม่', 'tag']].filter(Boolean);
+  const work = j.work.length ? 'ประกาศระบุว่า: ' + j.work.join(', ') : 'ประกาศไม่ได้บอกว่างานหนักแค่ไหน ถามนายจ้างเรื่องการยกของ การยืนนาน และกะกลางคืน';
+  const extra = [j.education.includes(' ถึง ') && 'วุฒิที่รับ: ' + j.education, work, compare(j), j.provinces.length > 3 && 'จังหวัด: ' + j.provinces.join(', '), j.description, j.welfare && 'สวัสดิการ: ' + j.welfare].filter(Boolean);
   return el('li', { className: 'job' },
+    tags.length && el('div', {}, ...tags.map(([t, c]) => el('span', { className: c }, t))),
     el('div', { className: 'top' },
-      el('div', {}, el('h3', {}, j.title), el('p', {}, j.employer)),
-      el('p', { className: 'pay' }, pay, j.payMin && j.payUnit !== 'เดือน' && el('small', {}, `ประมาณ ${baht(j.monthly)} บาท/เดือน ถ้าทำเต็มเวลา`))),
+      el('div', {}, el('h3', {}, el('a', link, j.title)), el('p', {}, j.employer)),
+      el('p', { className: 'pay' }, pay, j.payMin && j.payUnit !== 'เดือน' && el('small', {}, `ราว ${baht(j.monthly)} บาท/เดือน`))),
     el('ul', { className: 'facts' },
-      fact('place', place), fact('person', age), fact('time', j.hours && `${j.hours.replace('-', ' ถึง ')} น.`),
-      fact('work', `${j.contract}, รับ ${baht(j.openings)} คน`), fact('school', j.education)),
+      fact('place', place), fact('person', age), fact('time', j.hours && `${j.hours} น.`),
+      fact('work', `${j.contract} รับ ${baht(j.openings)} คน`), fact('school', j.education.replace(/^([^,\s]+)(?:,.*)? ถึง .*/, '$1 ขึ้นไป'))),
     ...notes.map(t => el('p', { className: 'note' }, t)),
-    extra.length && el('details', {}, el('summary', {}, 'รายละเอียดงาน'), ...extra.map(t => el('p', {}, t))),
+    el('details', {}, el('summary', {}, 'รายละเอียดงาน'), ...extra.map(t => el('p', {}, t)),
+      el('p', {}, el('a', { href: `jobs/${j.id}.html`, ariaLabel: `เปิดหน้าเต็ม ${j.title}` }, 'เปิดหน้าเต็ม')),
+      readButton([j.title, j.employer, place, pay, age, j.hours && `เวลา ${j.hours.replace('-', ' ถึง ')}`, j.description].filter(Boolean).join('. '))),
     el('div', { className: 'foot' },
-      el('a', { className: 'btn', href: /^https:/.test(j.url) ? j.url : '#', target: '_blank', rel: 'noopener', ariaLabel: `ดูเบอร์ติดต่อและสมัคร ${j.title}` }, 'ดูเบอร์ติดต่อและสมัคร'),
-      el('span', {}, `จาก ${j.source}${j.posted ? ', ลงประกาศ ' + date(j.posted) : ''}${j.expires ? ', ปิดรับ ' + date(j.expires) : ''}`)));
+      el('a', { className: 'btn main', ...link, ariaLabel: `ดูประกาศต้นฉบับและสมัคร ${j.title}` }, 'ดูประกาศต้นฉบับและสมัคร', icon('open')),
+      saveButton(j.id, j.title, show),
+      el('a', { className: 'btn', href: lineUrl(j.id, j.title), target: '_blank', rel: 'noopener', ariaLabel: `ส่ง ${j.title} ทาง LINE` }, icon('send'), 'ส่ง LINE')),
+    el('p', { className: 'ref' }, `อ้างอิง: ${j.source}${/\d+$/.test(j.url) ? ' เลขที่ ' + j.url.match(/\d+$/)[0] : ''}${j.expires ? ', ปิดรับ ' + date(j.expires) : j.posted ? ', ลงประกาศ ' + date(j.posted) : ''}`));
 }
 
 const picked = new Set();
 const STEP = 10;
-let order = '', filter = '', limit = STEP;
+let order = '', filter = '', limit = STEP, onlySaved = false;
 function show() {
   const v = Object.fromEntries(['q', 'province', 'age', 'monthly', 'payUnit', 'contract', 'education', 'days', 'sort'].map(id => [id, $(id).value.trim()]));
   $('branches-row').hidden = !v.province;
+  $('branches-row').hidden ||= !jobs.some(j => j.branches);
   const words = v.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const since = v.days && new Date(Date.now() - v.days * 864e5).toISOString().slice(0, 10);
+  const since = v.days && day(-v.days);
   const local = j => !v.province || j.provinces.includes(v.province);
   const match = j =>
+    (!onlySaved || saved[j.id]) &&
     (local(j) || ($('branches').checked && j.branches)) &&
     words.every(w => j.words.includes(w)) &&
-    (!v.age || j.ageMin == null || (+v.age >= j.ageMin && +v.age <= (j.ageMax ?? 999))) &&
+    (!v.age || (+v.age >= (j.ageMin ?? 0) && +v.age <= (j.ageMax ?? 999))) &&
     (!v.monthly || j.monthly >= +v.monthly) &&
     (!v.payUnit || j.payUnit === v.payUnit) &&
     (!v.contract || j.contract === v.contract) &&
@@ -319,8 +316,9 @@ function show() {
     b.setAttribute('aria-pressed', picked.has(b.value));
   }
   const visible = found.filter(j => !picked.size || picked.has(j.kind));
-  visible.sort((a, b) => local(b) - local(a) || (v.sort === 'posted' ? (b.posted || '').localeCompare(a.posted || '') : (b[v.sort] || 0) - (a[v.sort] || 0)));
-  const now = JSON.stringify([v, [...picked], $('branches').checked]);
+  // Ads only for people with disabilities stay in the list, after the ones open to everyone.
+  visible.sort((a, b) => local(b) - local(a) || a.forDisabled - b.forDisabled || (v.sort === 'posted' ? (b.posted || '').localeCompare(a.posted || '') : v.sort === 'expires' ? (a.expires || '9').localeCompare(b.expires || '9') : (b[v.sort] || 0) - (a[v.sort] || 0)));
+  const now = JSON.stringify([v, [...picked], $('branches').checked, onlySaved]);
   if (now !== filter) { filter = now; limit = STEP; }
   jobs.forEach(j => { const i = visible.indexOf(j); j.card.hidden = i < 0 || i >= limit; });
   $('more').hidden = visible.length <= limit;
@@ -328,32 +326,132 @@ function show() {
   const next = visible.map(j => j.id).join();
   if (next !== order) { $('jobs').append(...visible.map(j => j.card)); order = next; }
   $('empty').hidden = visible.length > 0;
+  showNear(v.province, visible.filter(local).length);
+  showChips(v);
   $('count').textContent = `${baht(visible.length)} งาน รับรวม ${baht(visible.reduce((s, j) => s + j.openings, 0))} คน`;
 }
 
+function pickProvince(p) { $('province').value = p; show(); $('find').scrollIntoView(); }
+function showNear(p, count) {
+  const others = p && count < 3 ? nearest(PLACES[p]).filter(x => x !== p && places[x]).slice(0, 4) : [];
+  $('near').hidden = !others.length;
+  $('near').replaceChildren(...(others.length ? [el('p', {}, `${count ? `ใน${p}มีงานที่ตรง ${count} งาน` : `ตอนนี้ใน${p}ยังไม่มีงานที่ตรง`} จังหวัดใกล้เคียงที่มีประกาศ`),
+    el('div', { className: 'btns' }, ...others.map(x => el('button', { type: 'button', className: 'btn', onclick: () => pickProvince(x) }, `${x} (${places[x]})`)))] : []));
+}
+
+// Quick choices press the same filters as the form, so the two never disagree.
+function say(text) { $('say').textContent = text; $('say').hidden = !text; }
+const CHIPS = [['พาร์ทไทม์', 'contract', 'พาร์ทไทม์'], ['จ่ายรายวัน', 'payUnit', 'วัน'], ['จ่ายรายชั่วโมง', 'payUnit', 'ชั่วโมง'], ['จบประถมก็สมัครได้', 'education', '1']].map(([name, id, value]) => {
+  const b = el('button', { type: 'button', className: 'btn' }, name);
+  b.onclick = () => { $(id).value = $(id).value === value ? '' : value; show(); };
+  return { b, on: v => v[id] === value };
+});
+const nearMe = el('button', { type: 'button', className: 'btn', hidden: !navigator.geolocation }, 'ใกล้ฉัน');
+nearMe.onclick = () => {
+  say('กำลังหาตำแหน่งของคุณ');
+  navigator.geolocation.getCurrentPosition(({ coords: c }) => {
+    const p = nearest([(c.longitude - 97.2) * 38.6, (20.6 - c.latitude) * 40])[0];
+    say(`แสดงงานในจังหวัดที่ใกล้คุณ: ${p} ตำแหน่งของคุณไม่ถูกส่งออกจากเครื่องนี้`);
+    $('province').value = p; show();
+  }, () => say('หาตำแหน่งไม่ได้ เลือกจังหวัดในตัวกรองแทนได้'), { timeout: 10000 });
+};
+const savedChip = el('button', { type: 'button', className: 'btn' });
+savedChip.onclick = () => { onlySaved = !onlySaved; show(); };
+nearMe.prepend(icon('place'));
+$('chips').append(savedChip, nearMe, ...CHIPS.map(c => c.b));
+function showChips(v) {
+  CHIPS.forEach(c => c.b.setAttribute('aria-pressed', c.on(v)));
+  const kept = Object.keys(saved).length;
+  savedChip.hidden = !kept && !onlySaved;
+  savedChip.replaceChildren(icon('hearted'), `งานที่บันทึก (${kept})`);
+  savedChip.setAttribute('aria-pressed', onlySaved);
+  const gone = onlySaved ? Object.entries(saved).filter(([id]) => !jobs.some(j => j.id === id)) : [];
+  if (onlySaved) say(gone.length ? `งานที่บันทึกไว้แต่ปิดรับแล้ว: ${gone.map(g => g[1]).join(', ')}` : '');
+}
+
+if (DATA.updated) $('jobs').replaceChildren();  // the static list is for search engines and browsers without scripts
 jobs.forEach(j => { j.card = card(j); });
-for (const [, name, i] of KINDS) {
+for (const [name, i] of KINDS) {
   if (!jobs.some(j => j.kind === name)) continue;
-  const b = el('button', { type: 'button', value: name }, icon(i), name, el('span'));
+  const b = el('button', { type: 'button', value: name }, el('img', { src: `images/${i}.webp`, alt: '', width: 640, height: 480, loading: 'lazy' }), el('b', {}, name), el('span'));
   b.onclick = () => { picked.delete(name) || picked.add(name); show(); };
   $('kinds').append(b);
 }
 const places = {};
 jobs.forEach(j => j.provinces.forEach(p => { places[p] = (places[p] || 0) + 1; }));
-for (const id of ['province', 'place']) $(id).append(new Option('ทุกจังหวัด', ''), ...Object.keys(places).sort((a, b) => a.localeCompare(b, 'th')).map(p => new Option(`${p} (${places[p]})`, p)));
+for (const id of ['province', 'place', 'h-place']) $(id).append(new Option('ทุกจังหวัด', ''), ...Object.keys(PLACES).sort((a, b) => a.localeCompare(b, 'th')).map(p => new Option(`${p} (${places[p] || 0})`, p)));
+$('h-kind').append(...[...$('kinds').children].map(b => new Option(b.value)));
+
+// Job map: numbered bubbles over the outline of Thailand (Natural Earth, public domain).
+// Bubbles around Bangkok would cover each other, so push overlapping ones apart.
+const bubbles = Object.keys(places).filter(p => PLACES[p]).map(p => ({ p, n: places[p], x: PLACES[p][0], y: PLACES[p][1], r: Math.min(10 + Math.sqrt(places[p]) * 2, 24) }));
+for (let round = 0; round < 60; round++) for (const a of bubbles) for (const b of bubbles) {
+  const gap = a.r + b.r + 1 - Math.hypot(a.x - b.x, a.y - b.y);
+  if (a === b || gap <= 0) continue;
+  const angle = Math.atan2(b.y - a.y, b.x - a.x), share = gap * a.r / (a.r + b.r);
+  b.x += Math.cos(angle) * share; b.y += Math.sin(angle) * share;
+}
+function dot(p) {
+  const make = (tag, a) => { const x = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in a) x.setAttribute(k, a[k]); return x; };
+  const spot = bubbles.find(b => b.p === p);
+  const { x: cx, y: cy, r, n } = spot;
+  const g = make('g', { role: 'button', tabindex: 0, 'aria-label': `${p} ${n} งาน` }), t = make('text', { x: cx, y: cy }), title = make('title', {});
+  t.textContent = n; title.textContent = `${p} ${n} งาน`;
+  g.append(title, make('circle', { cx, cy, r }), t);
+  g.onclick = () => pickProvince(p);
+  g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickProvince(p); } };
+  return g;
+}
+$('map').hidden = !DATA.updated;
+$('dots').append(...bubbles.map(b => dot(b.p)));
+
+// Three questions that fill in the filters.
+$('help').onclick = () => $('helper').showModal();
+$('helper').onclick = e => { if (e.target === $('helper')) $('helper').close(''); };
+$('helper').onclose = () => {
+  if ($('helper').returnValue !== 'ok') return;
+  $('form').reset(); picked.clear(); onlySaved = false;
+  setTimeout(() => {  // after the form's own reset handler
+    $('age').value = $('h-age').value; $('province').value = $('h-place').value;
+    if ($('h-kind').value) picked.add($('h-kind').value);
+    show(); $('find').scrollIntoView();
+  });
+};
+
+// Voice search exists only in some browsers, which send the sound to their own speech service.
+const Speech = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (Speech) {
+  $('mic').hidden = false;
+  $('mic').onclick = () => {
+    const ear = Object.assign(new Speech(), { lang: 'th-TH' });
+    $('mic').textContent = 'กำลังฟัง';
+    ear.onresult = e => { $('q').value = e.results[0][0].transcript; show(); };
+    ear.onerror = () => say('ไม่ได้ยินเสียง ลองอีกครั้ง หรือพิมพ์แทนได้');
+    ear.onend = () => { $('mic').textContent = 'พูดเพื่อค้นหา'; };
+    ear.start();
+  };
+}
+
+// New jobs since this device last opened the page.
+const seen = store.get('seen');
+if (DATA.updated) {
+  const n = seen ? jobs.filter(j => !seen.includes(j.id)).length : 0;
+  if (n) { $('fresh').hidden = false; $('fresh').textContent = `มีงานใหม่ ${n} งาน ตั้งแต่คุณเปิดเว็บนี้ครั้งก่อน`; }
+  store.set('seen', jobs.map(j => j.id));
+}
 
 if (DATA.updated) {
-  $('total').textContent = `วันนี้มี ${baht(jobs.length)} งาน เปิดรับ ${baht(jobs.reduce((s, j) => s + j.openings, 0))} คน`;
+  $('total').textContent = `วันนี้มี ${baht(jobs.length)} งาน เปิด⁠รับ ${baht(jobs.reduce((s, j) => s + j.openings, 0))} คน`;
   $('updated').textContent = `อัปเดต ${date(DATA.updated)} เวลา ${DATA.updated.slice(11, 16)} น.`;
   const hours = (Date.now() - new Date(DATA.updated)) / 3600e3;
   if (hours > 36) { $('stale').hidden = false; $('stale').textContent = `ข้อมูลนี้ไม่ได้อัปเดตมา ${Math.floor(hours / 24)} วัน บางงานอาจปิดรับแล้ว`; }
 } else {
-  $('stale').hidden = false; $('stale').textContent = 'โหลดข้อมูลงานไม่ได้ ลองเปิดหน้านี้ใหม่';
+  $('stale').hidden = false; $('stale').textContent = 'โหลดข้อมูลงานไม่ได้ ตัวกรองจึงใช้ไม่ได้ ลองเปิดหน้านี้ใหม่';
 }
 if (matchMedia('(max-width: 899px)').matches) $('filters').open = false;
 $('form').addEventListener('input', show);
 $('form').addEventListener('submit', e => e.preventDefault());
-$('form').addEventListener('reset', () => { picked.clear(); setTimeout(show); });
+$('form').addEventListener('reset', () => { picked.clear(); onlySaved = false; say(''); setTimeout(show); });
 $('sort').addEventListener('change', show);
 $('quick').addEventListener('submit', e => {
   e.preventDefault();
@@ -365,9 +463,37 @@ $('more').onclick = () => {
   const next = $('jobs').querySelectorAll('.job:not([hidden])').length;
   limit += STEP;
   show();
-  $('jobs').querySelectorAll('.job:not([hidden]) .btn')[next]?.focus({ preventScroll: true });
+  $('jobs').querySelectorAll('.job:not([hidden])')[next]?.querySelector('.btn').focus({ preventScroll: true });
 };
-show();
+if (DATA.updated) show();
+
+// Opening photos: a new one about every 5 seconds. Each loads only when its turn comes.
+const PHOTOS = ['หญิงสูงวัยสวมงอบยิ้มขณะพายเรือขายผัก', 'หญิงผมขาวสวมเสื้อสีฟ้าหัวเราะ', 'ผู้ค้าสูงวัยสวมงอบในตลาดน้ำ', 'หญิงสูงวัยนั่งถือหนังสือในสวน', 'หญิงสูงวัยยืนหน้าร้านขายของชำ', 'ชายสูงวัยสวมหมวกใบไม้สานยิ้มกว้าง', 'ชายและหญิงสูงวัยยืนยิ้มหน้าร้าน', 'หญิงสูงวัยสวมงอบนั่งในเรือ', 'หญิงผมขาวนั่งเปลญวน', 'คนสูงวัยคุยกันที่เคาน์เตอร์ร้านอาหาร', 'หญิงสูงวัยสวมหมวกสานยิ้มในตลาด', 'หญิงสูงวัยยกนิ้วโป้งสองข้าง', 'ชายสวมหมวกยิ้มในเรือ', 'คนสูงวัยสวมงอบยิ้มกว้าง', 'ชายและหญิงสูงวัยหัวเราะในร้านกาแฟ', 'คนทำอาหารสวมหมวกคลุมผมหน้าเตา', 'ชายสวมหมวกนั่งพักริมรั้ว', 'หญิงสูงวัยหัวเราะ', 'หญิงสูงวัยสวมงอบในสวน', 'คนขับรถรับจ้างสูงวัยนั่งบนรถ', 'ชายสูงวัยยิ้มกลางแดดอุ่น', 'ชายและหญิงสูงวัยยืนคู่กันในสวน', 'หญิงสูงวัยพนมมือยิ้ม', 'หญิงผมขาวสวมเสื้อสีน้ำเงินนั่งขายผัก'];
+const PLAY = 'M8 5v14l11-7z', PAUSE = 'M6 19h4V5H6v14zm8-14v14h4V5h-4z';
+let photo = 0, busy = false, paused = false;
+function setPaused(on) {
+  paused = on;
+  $('pause').setAttribute('aria-label', on ? 'เล่นภาพสไลด์' : 'หยุดภาพสไลด์');
+  $('pause').querySelector('path').setAttribute('d', on ? PLAY : PAUSE);
+}
+async function nextPhoto() {
+  if (paused || busy || document.hidden || scrollY > innerHeight) return;
+  busy = true;
+  photo = (photo + 1) % PHOTOS.length;
+  const old = document.querySelector('.scene'), pic = old.cloneNode(true), img = pic.querySelector('img');
+  pic.querySelector('source').srcset = `images/hero-phone-${photo + 1}.webp`;
+  img.src = `images/hero-${photo + 1}.webp`;
+  img.alt = PHOTOS[photo];
+  try {
+    await img.decode();
+    if (!paused) { old.after(pic); setTimeout(() => old.remove(), 1500); }
+    else photo = (photo || PHOTOS.length) - 1;
+  } catch { /* photo did not load: keep this one, try the next in 5 seconds */ }
+  busy = false;
+}
+$('pause').onclick = () => setPaused(!paused);
+setPaused(matchMedia('(prefers-reduced-motion: reduce)').matches);
+setInterval(nextPhoto, 5000);
 </script>
 </body>
 </html>

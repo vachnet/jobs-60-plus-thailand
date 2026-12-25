@@ -1,19 +1,29 @@
 #!/usr/bin/env python3.11
-"""Collect Thai job ads open to people aged 60+ into data/jobs.js.
+"""Collect Thai job ads open to people aged 60+ into data/jobs.js, then let build.py write the pages.
 
-python3.11 collect.py         refresh the data
+python3.11 collect.py         refresh the data (about 2 minutes)
+python3.11 collect.py --full  the same, but reads all partner ads instead of the newest 1,000 (about 15 to 20 minutes)
 python3.11 collect.py --test  offline self-check
 
-Source: ไทยมีงานทำ, Department of Employment. Its own listings plus its partner feed (JobBKK and others).
+Sources
+1. ไทยมีงานทำ, Department of Employment: its age filter finds every ad whose age range reaches 60.
+2. Its partner feed (JobBKK, Adecco and others): no age field, so titles and ad text are searched.
+3. ThaiJobsGov: local-government posts reserved for people aged 60+. Facts only, linked to its page.
 JobThai, JobTopGun and HaaJob forbid reuse in their terms, so index.html only links to them.
 """
-import html, http.cookiejar, json, re, sys, time, urllib.parse, urllib.request
+import hashlib, html, http.cookiejar, json, re, sys, time, urllib.error, urllib.parse, urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from itertools import islice
 from pathlib import Path
 
+from build import publish, render, facts, write, job_page, posting, groups
+
 BASE = 'https://xn--72c5abh2bf8icw0m9d.doe.go.th'
-OUT = Path(__file__).parent / 'data' / 'jobs.js'
+ROOT = Path(__file__).parent
+OUT = ROOT / 'data' / 'jobs.js'
+GOV = 'https://www.thaijobsgov.com/wp-json/wp/v2/posts'
 NOW = datetime.now(timezone(timedelta(hours=7)))
 
 PROVINCES = '''กรุงเทพมหานคร กระบี่ กาญจนบุรี กาฬสินธุ์ กำแพงเพชร ขอนแก่น จันทบุรี ฉะเชิงเทรา ชลบุรี ชัยนาท ชัยภูมิ ชุมพร
@@ -23,7 +33,24 @@ PROVINCES = '''กรุงเทพมหานคร กระบี่ กา
 สตูล สมุทรปราการ สมุทรสงคราม สมุทรสาคร สระแก้ว สระบุรี สิงห์บุรี สุโขทัย สุพรรณบุรี สุราษฎร์ธานี สุรินทร์ หนองคาย หนองบัวลำภู
 อ่างทอง อำนาจเจริญ อุดรธานี อุตรดิตถ์ อุทัยธานี อุบลราชธานี'''.split()
 
-PARTNER_WORDS = ('เกษียณ', 'สูงอายุ', 'สูงวัย', 'วัยเก๋า')
+# Searched in partner job titles. Tested 2026-12-25: 'อาวุโส' and 'senior' mean job rank, and '60' means pay, so they are left out.
+PARTNER_WORDS = ('เกษียณ', 'สูงอายุ', 'สูงวัย', 'วัยเก๋า', 'วัยอิสระ', '60 ปี', 'ไม่จำกัดอายุ', 'retire')
+NEWEST = 20  # partner pages of 50 ads, and three times as many government pages of 10, read for wording inside the ad
+# "No age limit", but not "ไม่จำกัดเพศ อายุ 25-40" (any gender, aged 25-40).
+NO_LIMIT = re.compile(r'ไม่(?:จำกัด|กำหนด|เกี่ยง)\s*(?:เพศ\s*(?:(?:และ|หรือ|/|,)\s*|(?:และ\s*)?ไม่จำกัด\s*))?(?:วัย|อายุ)(?!\s*[:：]*\s*(?:ระหว่าง\s*)?\d)')
+AGE_RANGE = re.compile(r'อายุ[^\d\n]{0,20}(\d\d)\s*(?:ปี)?\s*(?:-|–|ถึง)\s*([6-9]\d)(?!\d)|อายุ[^\d\n]{0,12}ไม่เกิน\s*([6-9]\d)(?!\d)')
+OVER_50 = re.compile(r'อายุ[^\d\n]{0,12}([5-7]\d)\s*(?:ปี)?\s*ขึ้นไป')
+# Not "หลังเกษียณ": insurance sales ads talk about saving for it.
+RETIRED = re.compile(r'(?:รับ|เหมาะ)\S{0,8}(?:วัย|ผู้|พนักงาน)เกษียณ|เกษียณสำราญ|วัยเก๋า|(?:ยินดี|เปิด|สมัคร)รับ(?:สมัคร)?ผู้(?:สูงอายุ|สูงวัย)')
+STUDENTS = re.compile(r'ฝึกงาน|นักศึกษา|น้อง ?ๆ')
+
+# Kinds of work shown to visitors, from the Department of Employment's job functions.
+KINDS = ((r'^การขาย', 'ขายและจัดเรียงสินค้า'), (r'^บริการลูกค้า|^ท่องเที่ยว', 'บริการลูกค้า'), (r'^อาหาร', 'อาหารและเครื่องดื่ม'),
+         (r'^ส่งเอกสาร', 'ขับรถ แม่บ้าน รปภ.'), (r'^โรงงาน|^ช่าง|^วิศวกร|^เกษตร', 'โรงงาน ช่าง คนสวน'), (r'^จัดซื้อ', 'คลังสินค้า'),
+         (r'^ธุรการ|^บัญชี|^บุคคล|^เลขา|^ผู้บริหาร|^ประชาสัมพันธ์|^คอมพิวเตอร์|^กฎหมาย', 'งานสำนักงาน'), (r'', 'อื่น ๆ'))
+# What the ad itself says about how hard the work is. Never guessed from the job title.
+WORK = ((r'(?<!แ)ยก(?:ของ|สินค้า|สิ่งของ|กล่อง|น้ำหนัก)|แบก', 'ยกของ'), (r'ยืน(?:ทำงาน|นาน|ขาย)', 'ยืนทำงาน'), (r'กลางคืน|กะดึก|เข้ากะ|เป็นกะ|หมุนกะ', 'เข้ากะหรือทำงานกลางคืน'),
+        (r'ล่วงเวลา|\bOT\b|โอที', 'มีล่วงเวลา'))
 # These titles are jobs caring for older people, not jobs offered to them.
 CARE = re.compile(r'(ดูแล|ดูเเล|พยาบาล|บริบาล|ครู|สอน|caregiver)', re.I)
 # The partner feed gives the employer's industry, not the job function, so read the function from the title.
@@ -42,20 +69,21 @@ def fetch(path, form=None):
         try:
             time.sleep(0.2)
             return opener.open(BASE + path, body, timeout=40).read().decode('utf-8', 'replace')
-        except OSError:
+        except OSError as e:
             if wait is None:
                 raise
-            time.sleep(wait)
+            # The site allows 180 requests a minute. If it says stop, wait a full minute.
+            time.sleep(60 if isinstance(e, urllib.error.HTTPError) and e.code == 429 else wait)
 
 
-def pages(path, form):
+def pages(path, form, limit=10, most=None):
     page = 1
     while True:
-        r = json.loads(fetch(path, {**form, 'page': page, 'limit': 10}))
+        r = json.loads(fetch(path, {**form, 'page': page, 'limit': limit}))
         if r.get('status') != 'success':
             raise RuntimeError(f'{path} answered {str(r)[:200]}')
         yield from r['data']
-        if page >= int(r['allpage']):
+        if page >= int(r['allpage']) or page == most:
             return
         page += 1
 
@@ -137,7 +165,7 @@ def government_job(a, page, functions):
         'function': functions.get(a['JobFieldID'], 'งานอื่นๆ'),
         'payMin': low, 'payMax': high, 'payUnit': unit, 'payUnitCorrected': corrected, 'monthly': monthly,
         'contract': 'พาร์ทไทม์' if 'part' in contract.lower() else 'ชั่วคราว' if 'ชั่วคราว' in contract else 'ประจำ',
-        'ageMin': int(ages[0]) if ages else None, 'ageMax': int(ages[1]) if len(ages) > 1 else None,
+        'ageMin': int(ages[0]) if ages else None, 'ageMax': int(ages[1]) if len(ages) > 1 else None, 'ageNote': 'รับผู้สูงอายุ ไม่ระบุช่วงอายุ',
         'education': re.sub(r'\{\{.*?\}\}', '', after(page, 'ระดับการศึกษา')).strip(),
         'hours': '-'.join(hours) if len(hours) == 2 else '',
         'openings': max(int(a['PositionAmount'] or 0) - int(a['HiredAmount'] or 0), 0),
@@ -146,28 +174,100 @@ def government_job(a, page, functions):
         'source': 'ไทยมีงานทำ', 'url': f"{BASE}/job/detail/{a['JobAnnounceID']}"}
 
 
-def partner_job(x):
+def age_in_text(s):
+    """(youngest, oldest, note) when the ad's own words welcome people aged 60+, else None."""
+    if m := AGE_RANGE.search(s):
+        return int(m[1]) if m[1] else None, int(m[2] or m[3]), f'รับอายุไม่เกิน {m[2] or m[3]} ปี'
+    if NO_LIMIT.search(s) and not STUDENTS.search(s):
+        return None, None, 'ประกาศระบุว่าไม่จำกัดอายุ'
+    if m := OVER_50.search(s):
+        return int(m[1]), None, ''
+    if RETIRED.search(s):
+        return None, None, 'รับผู้สูงอายุ ไม่ระบุช่วงอายุ'
+
+
+def partner_job(x, ages=(None, None, 'รับผู้เกษียณ ไม่ระบุช่วงอายุ')):
     title = text(x['PositionName'])
     low, high, unit, corrected, monthly = pay(x['WageMin'], x['WageMax'], x['SalaryUnit'])
     contract = x['JobAnnounceType'] or ''
     return {
-        'id': f"partner-{x['Url']}", 'title': title, 'employer': text(x['EmployerName']),
+        'id': 'partner-' + hashlib.md5(x['Url'].encode()).hexdigest()[:10], 'title': title, 'employer': text(x['EmployerName']),
         'provinces': provinces(x['WorkProvince']), 'district': ', '.join(dict.fromkeys(re.split(r',\s*', x['WorkDistrict'] or ''))),
         'function': next((f for rx, f in FUNCTIONS if re.search(rx, title)), 'งานอื่นๆ'),
         'payMin': low, 'payMax': high, 'payUnit': unit, 'payUnitCorrected': corrected, 'monthly': monthly,
         'contract': 'พาร์ทไทม์' if re.search('part|พาร์ท', contract, re.I) else 'ประจำ' if 'ประจำ' in contract else 'ชั่วคราว',
-        'ageMin': x['AgeMin'], 'ageMax': x['AgeMax'],
+        'ageMin': ages[0], 'ageMax': ages[1], 'ageNote': ages[2],
         'education': ' ถึง '.join(dict.fromkeys(d for d in (x['DegreeMin'], x['DegreeMax']) if d)), 'hours': '',
         'openings': int(x['PositionAmount'] or 0), 'forDisabled': False, 'description': clean(text(x['JobDescription'])), 'welfare': clean(x['Welfare']),
         'posted': iso(x['AnnounceDate']), 'expires': iso(x['ExpireDate']),
-        'source': 'JobBKK' if x['Source'] == 'jobbkk' else x['Source'], 'url': x['Url']}
+        'source': 'JobBKK' if x['Source'] == 'jobbkk' else x['Source'] or 'เว็บพันธมิตร', 'url': x['Url']}
 
 
 def for_seniors(title):
     return bool(re.search(r'เกษียณ|สูงวัย|วัยเก๋า|สูงอายุ', title)) and not CARE.search(title)
 
 
-def collect():
+def partner_jobs(form, old, full):
+    """Partner ads whose title or text welcomes people aged 60+."""
+    found = {}
+
+    def look(rows):
+        for x in rows:
+            title, url = text(x['PositionName']), str(x['Url'])
+            ages = age_in_text(title + ' | ' + text(x['JobDescription']))
+            if url.startswith('https://') and (ages or for_seniors(title)):
+                found[url] = partner_job(x, ages) if ages else partner_job(x)
+
+    for word in PARTNER_WORDS:
+        look(pages('/api/doepartner/filter', {**form, 'position': word}))
+    look(pages('/api/doepartner/filter', form, 50, None if full else NEWEST))
+    # Older ads found by an earlier run: look each one up by its title, and keep it only if it is still listed.
+    for j in old:
+        if j['id'].startswith('partner-') and j['url'] not in found:
+            same = (x for x in pages('/api/doepartner/filter', {**form, 'position': j['title'][:40]}, 50) if x['Url'] == j['url'])
+            look(islice(same, 1))
+    return list(found.values())
+
+
+MONTHS = 'มกราคม กุมภาพันธ์ มีนาคม เมษายน พฤษภาคม มิถุนายน กรกฎาคม สิงหาคม กันยายน ตุลาคม พฤศจิกายน ธันวาคม'.split()
+
+
+def state_job(p):
+    """A ThaiJobsGov post as a job, or None unless it is a post for people aged 60+. Facts only, no copied text."""
+    title, body = text(p['title']['rendered']), text(p['content']['rendered'])
+    role = re.search(r'ตำแหน่ง\s*(พนักงานผู้สูงอายุ\S*)', body)
+    end = re.search(r'(?<!เ)ปิดรับสมัคร\s*(\d{1,2}) (' + '|'.join(MONTHS) + r') (25\d\d)', body)
+    if not role or not end or not re.search(r'(?:ไม่ต่ำกว่า|ตั้งแต่)\s*60\s*ปี|60\s*ปี(?:บริบูรณ์)?\s*ขึ้นไป', body):
+        return None
+    employer = re.split(r'\s*(?:เปิด)?รับสมัคร', title)[0]
+    wage, amount = re.search(r'เงินเดือน\s*([\d,]+)\s*บาท', body), re.search(r'จำนวนรับทั้งหมด\s*(\d+)', body)
+    low, high, unit, corrected, monthly = pay(wage and wage[1], None, 'เดือน')
+    return {
+        'id': f"state-{p['id']}", 'title': role[1], 'employer': employer, 'provinces': provinces(employer), 'district': '', 'function': 'งานหน่วยงานรัฐ',
+        'payMin': low, 'payMax': high, 'payUnit': unit, 'payUnitCorrected': corrected, 'monthly': monthly, 'contract': 'ชั่วคราว',
+        'ageMin': 60, 'ageMax': None, 'ageNote': '', 'education': 'ตามประกาศ', 'hours': '', 'openings': int(amount[1]) if amount else 1, 'forDisabled': False,
+        'description': 'งานของหน่วยงานรัฐที่เปิดรับเฉพาะผู้สูงอายุ บางตำแหน่งต้องเคยรับราชการ อ่านคุณสมบัติและเอกสารในประกาศก่อนสมัคร', 'welfare': '',
+        'posted': p['date'][:10], 'expires': f'{int(end[3]) - 543}-{MONTHS.index(end[2]) + 1:02}-{int(end[1]):02}', 'source': 'ThaiJobsGov', 'url': p['link']}
+
+
+def state_jobs(old):
+    since, posts, page = (NOW - timedelta(days=45)).strftime('%Y-%m-%dT00:00:00'), [], 1
+    try:
+        while True:
+            q = urllib.parse.urlencode({'after': since, 'per_page': 100, 'page': page, '_fields': 'id,date,link,title,content'})
+            with opener.open(f'{GOV}?{q}', timeout=60) as r:
+                posts += json.load(r)
+                if page >= int(r.headers['X-WP-TotalPages']):
+                    break
+            page += 1
+            time.sleep(1)
+    except (OSError, ValueError, TypeError) as e:  # a small extra source must not stop the main one
+        print(f'WARNING ThaiJobsGov not read, its old jobs kept: {e}')
+        return [j for j in old if j['source'] == 'ThaiJobsGov']
+    return list(filter(None, map(state_job, posts)))
+
+
+def collect(old, full=False):
     token = re.search(r'name="_token"[^>]*value="([^"]+)"', fetch('/job'))[1]
     form = {'_token': token, 'sort': 'latest'}
     functions = {f['value']: f['name'].strip(' /') for f in json.loads(fetch('/api/job/type', form))['data']}
@@ -176,34 +276,52 @@ def collect():
     for want in ({'ApplicantTypeID': 2}, {'min_age': 60}):
         for row in pages('/api/job/filter', {**form, 'type': '/job/detail', **want}):
             ads[row['content']['allData']['JobAnnounceID']] = row['content']['allData']
+    # Some employers welcome older workers in the text but leave the age field at, say, 20-45.
+    ids, said, path = set(ads), {}, '/api/job/filter'
+
+    def look(rows):
+        for row in rows:
+            a = row['content']['allData']
+            if a['JobAnnounceID'] not in ids and (ages := age_in_text(text(a['JobPosition']) + ' | ' + text(a['JobDescription']))):
+                ads[a['JobAnnounceID']], said[a['JobAnnounceID']] = a, ages
+
+    look(pages(path, {**form, 'type': '/job/detail'}, most=None if full else NEWEST * 3))
+    for j in old:  # found by an earlier run and older than the pages just read
+        if j['id'].startswith('doe-') and int(j['id'][4:]) not in ads:
+            same = (r for r in pages(path, {**form, 'type': '/job/detail', 'position': j['title'][:40]}) if f"doe-{r['content']['allData']['JobAnnounceID']}" == j['id'])
+            look(islice(same, 1))  # stops reading pages once found
     with ThreadPoolExecutor(3) as pool:  # 3 at a time to stay gentle on a public service
         details = pool.map(lambda i: fetch(f'/job/detail/{i}'), ads)
         jobs = [government_job(a, page, functions) for a, page in zip(ads.values(), details)]
-    seen = set()
-    for word in PARTNER_WORDS:
-        for x in pages('/api/doepartner/filter', {**form, 'position': word}):
-            if x['Url'] not in seen and str(x['Url']).startswith('https://') and for_seniors(x['PositionName']):
-                seen.add(x['Url'])
-                jobs.append(partner_job(x))
-    today = NOW.date().isoformat()
-    return [j for j in jobs if not j['expires'] or j['expires'] >= today]
+    for j in jobs:
+        if ages := said.get(int(j['id'][4:])):
+            j['ageMin'], j['ageMax'], j['ageNote'] = ages
+    jobs += partner_jobs(form, old, full) + state_jobs(old)
+    for j in jobs:
+        words = ' '.join((j['title'], j['description'], j['welfare']))
+        j['kind'] = next(name for rx, name in KINDS if re.search(rx, j['function']))
+        j['work'] = [label for rx, label in WORK if re.search(rx, words)]
+    today, year_ago = NOW.date().isoformat(), (NOW - timedelta(days=365)).date().isoformat()
+    # Partner ads often have no closing date; after a year they are almost surely filled.
+    return [j for j in jobs if (j['expires'] >= today if j['expires'] else (j['posted'] or today) >= year_ago)]
 
 
 def main():
-    jobs = collect()
     old = json.loads(OUT.read_text('utf-8').split('=', 1)[1].rstrip(';\n'))['jobs'] if OUT.exists() else []
+    jobs = collect(old, '--full' in sys.argv)
     aged = sum(j['ageMin'] is not None for j in jobs)
     # A site change usually shows up as missing jobs or missing ages. Keep the last good file then.
     if len(jobs) < max(10, len(old) * 0.4) or aged < len(jobs) * 0.5:
         sys.exit(f'STOPPED, old data kept: got {len(jobs)} jobs ({aged} with an age), last run had {len(old)}')
     jobs.sort(key=lambda j: j['posted'] or '', reverse=True)
-    data = json.dumps({'updated': NOW.isoformat(timespec='minutes'), 'jobs': jobs}, ensure_ascii=False, indent=1)
+    updated = NOW.isoformat(timespec='minutes')
+    data = json.dumps({'updated': updated, 'jobs': jobs}, ensure_ascii=False, indent=1)
     OUT.parent.mkdir(exist_ok=True)
-    tmp = OUT.with_suffix('.tmp')
-    tmp.write_text('window.JOB_DATA = ' + data.replace('<', '\\u003c') + ';\n', 'utf-8')
-    tmp.replace(OUT)
+    write(OUT, 'window.JOB_DATA = ' + data.replace('<', '\\u003c') + ';\n')
+    publish(jobs, updated)
     before, now = {j['id'] for j in old}, {j['id'] for j in jobs}
-    print(f"OK {len(jobs)} jobs, {sum(j['openings'] for j in jobs)} openings, {len(now - before)} new, {len(before - now)} gone")
+    print(f"OK {len(jobs)} jobs, {sum(j['openings'] for j in jobs)} openings, {len(now - before)} new, {len(before - now)} gone, sources: "
+          + ', '.join(f'{s} {n}' for s, n in Counter(j['source'] for j in jobs).most_common()))
 
 
 def test():
@@ -221,6 +339,32 @@ def test():
     assert provinces('อุบลราชธานี', 'ในจังหวัด อุบลราชธานี สุรินทร์ และยโสธร') == ['อุบลราชธานี', 'ยโสธร', 'สุรินทร์']
     c = clean('ติดต่อคุณสมมติ  091 234 5678\r\n(คุณเอ) 0812345678\r\nงานขาย 20 คน\r\nสนใจติดต่อ\r\nLine ID@abc\r\nhttps://x.y/z a@b.co')
     assert c == 'งานขาย 20 คน', c
+    job = {'title': '<b>ขาย</b>', 'employer': 'ก & ข', 'provinces': ['ตาก'], 'function': 'การขาย', 'payMin': 350.0, 'payMax': None, 'payUnit': 'วัน',
+           'ageMin': 60, 'ageMax': 70, 'contract': 'ประจำ', 'openings': 2, 'expires': '2027-01-05', 'source': 'x', 'url': 'javascript:alert(1)',
+           'id': 'doe-1', 'kind': 'ขายและจัดเรียงสินค้า', 'work': ['ยกของ'], 'district': '', 'hours': '', 'education': '', 'description': 'ก</script>', 'welfare': '', 'posted': '2026-12-20', 'monthly': 9100, 'ageNote': ''}
+    assert facts(job) == 'ก & ข, ตาก, 350 บาท/วัน, อายุ 60-70 ปี, ประจำ, รับ 2 คน, ปิดรับ 5 ม.ค. 2570', facts(job)
+    page = ''.join(f'<!--{n}:start-->old<!--{n}:end-->' for n in ('data', 'total', 'updated', 'jobs', 'faq', 'links'))
+    lists = groups([job, job, job])
+    done = render(page, [job], '2026-12-24T12:30+07:00', lists)
+    assert 'old' not in done and '<b>' not in done and 'javascript:' not in done and '&lt;b&gt;ขาย' in done
+    assert render(done, [job], '2026-12-24T12:30+07:00', lists) == done
+    json.loads(re.search(r'ld\+json">(.*?)</script>', done)[1])
+    assert set(lists) >= {'province/ตาก.html', 'work/sell.html'} and groups([job]) == {}
+    one = job_page(job, [])
+    assert '<b>' not in one and 'javascript:' not in one and json.loads(re.search(r'ld\+json">(.*?)</script>', one)[1])['validThrough'].startswith('2027-01-05')
+    assert posting({**job, 'description': ''}) is None
+    assert age_in_text('คุณสมบัติ อายุ :: 30 – 60 ปี') == (30, 60, 'รับอายุไม่เกิน 60 ปี') and age_in_text('อายุไม่เกิน 65 ปี')[1] == 65
+    assert age_in_text('ไม่จำกัดเพศ ไม่จำกัดอายุ') and age_in_text('(ไม่จำกัดเพศและอายุ)') and age_in_text('ยินดีรับวัยเกษียณ')
+    assert age_in_text('ยินดีรับผู้สูงอายุเกิน 60') and age_in_text('อายุตั้งแต่ 18 - 70 ปี')[:2] == (18, 70) and age_in_text('อายุ 50 ขึ้นไป/ ไม่จำกัดวุฒิ')[:2] == (50, None)
+    for no in ('ไม่จำกัดเพศ อายุ 25-40 ปี', '1.ไม่จำกัดเพศอายุ:: 20 - 35 ปี', 'อายุ 20-45 ปี', 'เงินชดเชยเกษียณอายุ', 'น้องๆที่ฝึกงาน ไม่จำกัดอายุ', 'ขับรถให้ผู้บริหาร อายุ 71 ปี', 'ออมเงินเพื่อใช้หลังเกษียณให้เพียงพอ', 'ดูแลผู้สูงอายุที่บ้าน', 'อายุ 20 ปีขึ้นไป'):
+        assert not age_in_text(no), no
+    lift = next(rx for rx, label in WORK if label == 'ยกของ')
+    assert re.search(lift, 'จัดส่งและยกสินค้า') and not re.search(lift, 'คัดแยกของ')
+    post = {'id': 1, 'date': '2026-12-12T14:06:07', 'link': 'https://x', 'title': {'rendered': 'องค์การบริหารส่วนจังหวัดเชียงใหม่ เปิดรับสมัคร 1 อัตรา 2569'},
+            'content': {'rendered': 'ตำแหน่ง พนักงานผู้สูงอายุชำนาญงาน เงินเดือน 30,000 บาท เปิดรับสมัคร 21 ธันวาคม 2569 ปิดรับสมัคร 30 ธันวาคม 2569 อายุไม่ต่ำกว่า 60 ปี'}}
+    s = state_job(post)
+    assert (s['employer'], s['provinces'], s['payMin'], s['expires']) == ('องค์การบริหารส่วนจังหวัดเชียงใหม่', ['เชียงใหม่'], 30000, '2026-12-30'), s
+    assert state_job({**post, 'content': {'rendered': 'เบี้ยผู้สูงอายุ 60 ปีขึ้นไป'}}) is None
     print('self-check passed')
 
 

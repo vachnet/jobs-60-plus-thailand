@@ -1,6 +1,6 @@
 # งานวัย 60+ (Jobs in Thailand for people aged 60 and over)
 
-> รวมประกาศงานทั่วไทยที่รับคนอายุ 60 ปีขึ้นไป ข้อมูลเมื่อ 2026-12-25T17:12+07:00 มี 80 งาน ที่มา: ไทยมีงานทำ กรมการจัดหางาน และเว็บพันธมิตร
+> รวมประกาศงานทั่วไทยที่รับคนอายุ 60 ปีขึ้นไป ข้อมูลเมื่อ 2026-12-25T18:05+07:00 มี 80 งาน ที่มา: ไทยมีงานทำ กรมการจัดหางาน และเว็บพันธมิตร
 > Free, unofficial index of Thai job ads open to ages 60+. Every job links to its original ad, where people apply. Jobs may close at any time.
 
 - [เว็บไซต์ / Website](https://vachnet.github.io/jobs-60-plus-thailand/)

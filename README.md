@@ -21,6 +21,12 @@ python3.11 collect.py --test
 python3.11 collect.py
 ```
 
+Collect and upload to GitHub in one step. It uploads only job data, and stops if there are unfinished design edits:
+
+```bash
+./refresh.sh
+```
+
 Once a week, read the text of every ad instead of only the newest (15 to 20 minutes):
 
 ```bash

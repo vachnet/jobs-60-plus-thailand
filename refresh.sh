@@ -22,7 +22,8 @@ git push -q origin main || stop "push failed, the next run will send it"
 
 stamp=$(grep -o '"updated": *"[^"]*"' data/jobs.js | head -1)
 for _ in $(seq 30); do
-  if curl -fsS "https://vachnet.github.io/jobs-60-plus-thailand/data/jobs.js?$(date +%s)" 2>/dev/null | grep -qF "$stamp"; then echo "LIVE $stamp"; exit 0; fi
+  live=$(curl -fsS "https://vachnet.github.io/jobs-60-plus-thailand/data/jobs.js?$(date +%s)" || true)
+  if [[ $live == *"$stamp"* ]]; then echo "LIVE $stamp"; exit 0; fi
   sleep 10
 done
 echo "WARNING uploaded, but the live site still shows older data after 5 minutes"

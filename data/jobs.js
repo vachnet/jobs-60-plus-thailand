@@ -1,5 +1,5 @@
 window.JOB_DATA = {
- "updated": "2026-12-28T18:04+07:00",
+ "updated": "2026-12-29T06:05+07:00",
  "jobs": [
   {
    "id": "doe-3372101",
@@ -1302,6 +1302,37 @@ window.JOB_DATA = {
    ]
   },
   {
+   "id": "doe-3358499",
+   "title": "คนสวน",
+   "employer": "บริษัท เอส วี โพลิเมอร์ จำกัด",
+   "provinces": [
+    "อุตรดิตถ์"
+   ],
+   "district": "ทองแสนขัน",
+   "function": "โรงงาน/ผลิต/ควบคุมคุณภาพ",
+   "payMin": 347.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 9022,
+   "contract": "ประจำ",
+   "ageMin": 60,
+   "ageMax": 70,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ป.4, ป.6, ป.7 ถึง ม.3, ม.ศ.3",
+   "hours": "08:00-17:00",
+   "openings": 1,
+   "forDisabled": false,
+   "description": "คนสวน ตัดหญ้าบริเวณโรงงาน",
+   "welfare": "",
+   "posted": "2026-10-30",
+   "expires": "2027-01-28",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358499",
+   "kind": "โรงงาน ช่าง คนสวน",
+   "work": []
+  },
+  {
    "id": "doe-3358475",
    "title": "Sales (เซลล์)",
    "employer": "บริษัท ชื่นชมทวีรัตน์ จำกัด",
@@ -1364,37 +1395,6 @@ window.JOB_DATA = {
    "work": [
     "ยกของ"
    ]
-  },
-  {
-   "id": "doe-3358499",
-   "title": "คนสวน",
-   "employer": "บริษัท เอส วี โพลิเมอร์ จำกัด",
-   "provinces": [
-    "อุตรดิตถ์"
-   ],
-   "district": "ทองแสนขัน",
-   "function": "โรงงาน/ผลิต/ควบคุมคุณภาพ",
-   "payMin": 347.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 9022,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 70,
-   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
-   "education": "ป.4, ป.6, ป.7 ถึง ม.3, ม.ศ.3",
-   "hours": "08:00-17:00",
-   "openings": 1,
-   "forDisabled": false,
-   "description": "คนสวน ตัดหญ้าบริเวณโรงงาน",
-   "welfare": "",
-   "posted": "2026-10-30",
-   "expires": "2027-01-28",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3358499",
-   "kind": "โรงงาน ช่าง คนสวน",
-   "work": []
   },
   {
    "id": "doe-3358373",
@@ -1874,37 +1874,6 @@ window.JOB_DATA = {
    ]
   },
   {
-   "id": "doe-3356437",
-   "title": "พนักงานจัดเรียง",
-   "employer": "บริษัท อินเด็กช์ ลิฟวิ่งมอลล์ จำกัด (สนญ.)",
-   "provinces": [
-    "กรุงเทพมหานคร"
-   ],
-   "district": "เขตบางขุนเทียน",
-   "function": "การขาย/การตลาด",
-   "payMin": 400.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": false,
-   "monthly": 10400,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 80,
-   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
-   "education": "ม.6, ม.ศ.5 ถึง ป.ตรี",
-   "hours": "08:00-17:00",
-   "openings": 19,
-   "forDisabled": false,
-   "description": "บุคลิกภาพดี มีใจรักบริการ มีมนุษยสัมพันธ์ดี\n-สามารถทำงานในช่วงเวลา Peak time ตามเวลาที่กำหนดได้\n-ไม่จำเป็นต้องมีประสบการณ์",
-   "welfare": "",
-   "posted": "2026-10-20",
-   "expires": "2027-01-18",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356437",
-   "kind": "ขายและจัดเรียงสินค้า",
-   "work": []
-  },
-  {
    "id": "doe-3356468",
    "title": "พนักงานบริการ",
    "employer": "บริษัท แฮปปี้ เนสท์ สเปซ จำกัด",
@@ -2159,6 +2128,37 @@ window.JOB_DATA = {
    ]
   },
   {
+   "id": "doe-3356437",
+   "title": "พนักงานจัดเรียง",
+   "employer": "บริษัท อินเด็กช์ ลิฟวิ่งมอลล์ จำกัด (สนญ.)",
+   "provinces": [
+    "กรุงเทพมหานคร"
+   ],
+   "district": "เขตบางขุนเทียน",
+   "function": "การขาย/การตลาด",
+   "payMin": 400.0,
+   "payMax": null,
+   "payUnit": "วัน",
+   "payUnitCorrected": false,
+   "monthly": 10400,
+   "contract": "ประจำ",
+   "ageMin": 60,
+   "ageMax": 80,
+   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
+   "education": "ม.6, ม.ศ.5 ถึง ป.ตรี",
+   "hours": "08:00-17:00",
+   "openings": 19,
+   "forDisabled": false,
+   "description": "บุคลิกภาพดี มีใจรักบริการ มีมนุษยสัมพันธ์ดี\n-สามารถทำงานในช่วงเวลา Peak time ตามเวลาที่กำหนดได้\n-ไม่จำเป็นต้องมีประสบการณ์",
+   "welfare": "",
+   "posted": "2026-10-20",
+   "expires": "2027-01-18",
+   "source": "ไทยมีงานทำ",
+   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3356437",
+   "kind": "ขายและจัดเรียงสินค้า",
+   "work": []
+  },
+  {
    "id": "doe-3356480",
    "title": "บาริสต้า",
    "employer": "บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน)",
@@ -2313,37 +2313,6 @@ window.JOB_DATA = {
    "source": "JobBKK",
    "url": "https://www.jobbkk.com/jobs/detailurgent/41142/1389562",
    "kind": "ขายและจัดเรียงสินค้า",
-   "work": []
-  },
-  {
-   "id": "doe-3352703",
-   "title": "แม่บ้าน (สำนักงาน)",
-   "employer": "บริษัท รักษาความปลอดภัย ซีบีเอ็ม แฟซิลิตี้ส์ แมนเนจเม้นท์ (ไทยแลนด์) จำกัด",
-   "provinces": [
-    "กรุงเทพมหานคร"
-   ],
-   "district": "เขตคลองเตย",
-   "function": "ส่งเอกสาร-ผลิตภัณฑ์/ขับรถ/แม่บ้าน/รปภ.",
-   "payMin": 400.0,
-   "payMax": null,
-   "payUnit": "วัน",
-   "payUnitCorrected": true,
-   "monthly": 10400,
-   "contract": "ประจำ",
-   "ageMin": 60,
-   "ageMax": 60,
-   "ageNote": "รับผู้สูงอายุ ไม่ระบุช่วงอายุ",
-   "education": "ป.4, ป.6, ป.7 ถึง ป.ตรี",
-   "hours": "07:00-16:00",
-   "openings": 10,
-   "forDisabled": false,
-   "description": "เงินเดือนตามโครงสร้างบริษัท\n- ไม่จำเป็นต้องมีประสบการณ์",
-   "welfare": "",
-   "posted": "2026-09-30",
-   "expires": "2026-12-29",
-   "source": "ไทยมีงานทำ",
-   "url": "https://xn--72c5abh2bf8icw0m9d.doe.go.th/job/detail/3352703",
-   "kind": "ขับรถ แม่บ้าน รปภ.",
    "work": []
   },
   {
